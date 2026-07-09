@@ -20,6 +20,11 @@
         "name": "Game8 - Current and Upcoming Signal Search Banner Schedule",
         "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435687",
         "usedFor": ["crossCheckBannerHistory"]
+      },
+      {
+        "name": "Fandom - ZZZ Character Wiki",
+        "url": "https://zenless-zone-zero.fandom.com/wiki/Zhao",
+        "usedFor": ["agentMetadata", "buildDrafts"]
       }
     ]
   },
@@ -31,7 +36,7 @@
       "role": "Attack",
       "element": "Ice",
       "faction": "Victoria Housekeeping Co.",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/ellen",
       "banners": [
         { "name": "Mellow Waveride", "version": "1.0", "phase": "I", "type": "debut", "startDate": "2024-07-04", "endDate": "2024-07-24" },
@@ -40,7 +45,7 @@
       ],
       "build": {
         "discs": ["Puffer Electro 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT DMG / Disk 5 PEN Ratio or Ice DMG / Disk 6 ATK",
+        "mainStats": "Disk 4 CRIT DMG / Disk 5 PEN Ratio or Ice DMG / Disk 6 ATK%",
         "subStats": "CRIT DMG, CRIT Rate, ATK%, PEN"
       }
     },
@@ -51,7 +56,7 @@
       "role": "Attack",
       "element": "Ether",
       "faction": "Criminal Investigation Special Response Team",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/zhu-yuan",
       "banners": [
         { "name": "Unswerving Bullet", "version": "1.0", "phase": "II", "type": "debut", "startDate": "2024-07-24", "endDate": "2024-08-13" },
@@ -59,7 +64,7 @@
       ],
       "build": {
         "discs": ["Chaotic Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ether DMG or PEN Ratio / Disk 6 ATK",
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ether DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -70,7 +75,7 @@
       "role": "Stun",
       "element": "Electric",
       "faction": "Criminal Investigation Special Response Team",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/qingyi",
       "banners": [
         { "name": "Untainted Jade", "version": "1.1", "phase": "I", "type": "debut", "startDate": "2024-08-13", "endDate": "2024-09-04" },
@@ -89,7 +94,7 @@
       "role": "Anomaly",
       "element": "Physical",
       "faction": "Criminal Investigation Special Response Team",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/jane-doe",
       "banners": [
         { "name": "No Match Found", "version": "1.1", "phase": "II", "type": "debut", "startDate": "2024-09-04", "endDate": "2024-09-24" },
@@ -108,7 +113,7 @@
       "role": "Defense",
       "element": "Physical",
       "faction": "Sons of Calydon",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/caesar",
       "banners": [
         { "name": "Ember-Crowned Overlord", "version": "1.2", "phase": "I", "type": "debut", "startDate": "2024-09-24", "endDate": "2024-10-16" },
@@ -127,7 +132,7 @@
       "role": "Anomaly",
       "element": "Fire",
       "faction": "Sons of Calydon",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/burnice",
       "banners": [
         { "name": "Born to Burn", "version": "1.2", "phase": "II", "type": "debut", "startDate": "2024-10-16", "endDate": "2024-11-05" },
@@ -146,7 +151,7 @@
       "role": "Anomaly",
       "element": "Electric",
       "faction": "Hollow Special Operations Section 6",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/yanagi",
       "banners": [
         { "name": "Moonlit Serenity", "version": "1.3", "phase": "I", "type": "debut", "startDate": "2024-11-05", "endDate": "2024-11-27" },
@@ -165,7 +170,7 @@
       "role": "Stun",
       "element": "Fire",
       "faction": "Sons of Calydon",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/lighter",
       "banners": [
         { "name": "Champion of Embers", "version": "1.3", "phase": "II", "type": "debut", "startDate": "2024-11-27", "endDate": "2024-12-17" },
@@ -182,7 +187,7 @@
       "name": "Hoshimi Miyabi",
       "rank": "S",
       "role": "Anomaly",
-      "element": "Ice",
+      "element": "Frost",
       "faction": "Hollow Special Operations Section 6",
       "reviewStatus": "draft",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/miyabi",
@@ -192,7 +197,7 @@
       ],
       "build": {
         "discs": ["Branch & Blade Song 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 ATK",
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, Anomaly Proficiency"
       }
     },
@@ -203,14 +208,14 @@
       "role": "Attack",
       "element": "Electric",
       "faction": "Hollow Special Operations Section 6",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/harumasa",
       "banners": [
         { "name": "Per Aspera", "version": "1.4", "phase": "I", "type": "debut", "startDate": "2024-12-17", "endDate": "2025-01-21" }
       ],
       "build": {
-        "discs": ["Thunder Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Shadow Harmony 4-PC", "Woodpecker Electro 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -221,7 +226,7 @@
       "role": "Support",
       "element": "Ether",
       "faction": "Stars of Lyra",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/astra-yao",
       "banners": [
         { "name": "Thousand Melodies", "version": "1.5", "phase": "I", "type": "debut", "startDate": "2025-01-21", "endDate": "2025-02-12" },
@@ -241,15 +246,15 @@
       "role": "Attack",
       "element": "Fire",
       "faction": "Stars of Lyra",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/evelyn",
       "banners": [
         { "name": "Web of Light and Shadow", "version": "1.5", "phase": "II", "type": "debut", "startDate": "2025-02-12", "endDate": "2025-03-11" },
         { "name": "Web of Light and Shadow", "version": "2.2", "phase": "II", "type": "rerun", "startDate": "2025-09-24", "endDate": "2025-10-14" }
       ],
       "build": {
-        "discs": ["Inferno Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Woodpecker Electro 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -260,15 +265,15 @@
       "role": "Attack",
       "element": "Electric",
       "faction": "Silver Squad",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/soldier-0-anby",
       "banners": [
         { "name": "Electric Reflection", "version": "1.6", "phase": "I", "type": "debut", "startDate": "2025-03-11", "endDate": "2025-04-02" },
         { "name": "Exclusive Rescreening", "version": "2.5", "phase": "II", "type": "rerun", "startDate": "2026-01-21", "endDate": "2026-02-05" }
       ],
       "build": {
-        "discs": ["Thunder Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Shadow Harmony 4-PC", "Woodpecker Electro 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -279,14 +284,14 @@
       "role": "Stun",
       "element": "Electric",
       "faction": "OBOLS Squad",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/trigger",
       "banners": [
         { "name": "Out of Sight", "version": "1.6", "phase": "II", "type": "debut", "startDate": "2025-04-02", "endDate": "2025-04-22" },
         { "name": "Sights of Asphodel", "version": "2.2", "phase": "I", "type": "rerun", "startDate": "2025-09-03", "endDate": "2025-09-24" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
+        "discs": ["Shadow Harmony 4-PC", "Shockstar Disco 2-PC"],
         "mainStats": "Disk 4 CRIT or ATK / Disk 5 Electric DMG or PEN Ratio / Disk 6 Impact",
         "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
       }
@@ -298,14 +303,14 @@
       "role": "Anomaly",
       "element": "Ether",
       "faction": "Mockingbird",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/vivian",
       "banners": [
         { "name": "Soar Into the Gentle Night", "version": "1.7", "phase": "I", "type": "debut", "startDate": "2025-04-22", "endDate": "2025-05-14" },
         { "name": "Soar Into the Gentle Night", "version": "2.3", "phase": "I", "type": "rerun", "startDate": "2025-10-14", "endDate": "2025-11-05" }
       ],
       "build": {
-        "discs": ["Chaos Jazz 4-PC", "Freedom Blues 2-PC"],
+        "discs": ["Phaethon's Melody 4-PC", "Freedom Blues 2-PC"],
         "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Ether DMG or PEN Ratio / Disk 6 Anomaly Mastery",
         "subStats": "Anomaly Proficiency, ATK%, PEN"
       }
@@ -317,15 +322,15 @@
       "role": "Attack",
       "element": "Ice",
       "faction": "Mockingbird",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/hugo",
       "banners": [
         { "name": "As Yesterday Dies", "version": "1.7", "phase": "II", "type": "debut", "startDate": "2025-05-14", "endDate": "2025-06-05" },
         { "name": "As Yesterday Dies", "version": "2.4", "phase": "I", "type": "rerun", "startDate": "2025-11-25", "endDate": "2025-12-17" }
       ],
       "build": {
-        "discs": ["Polar Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Hormone Punk 4-PC", "Woodpecker Electro 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -336,16 +341,16 @@
       "role": "Rupture",
       "element": "Auric Ink",
       "faction": "Yunkui Summit",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/yixuan",
       "banners": [
         { "name": "Lonely Wayfarer Beyond", "version": "2.0", "phase": "I", "type": "debut", "startDate": "2025-06-05", "endDate": "2025-06-25" },
         { "name": "Lonely Wayfarer Beyond", "version": "2.6", "phase": "I", "type": "rerun", "startDate": "2026-02-05", "endDate": "2026-03-03" }
       ],
       "build": {
-        "discs": ["Yunkui Tales 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT / Disk 5 Auric Ink DMG or PEN Ratio / Disk 6 ATK",
-        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
+        "discs": ["Yunkui Tales 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ether DMG or PEN Ratio / Disk 6 HP%",
+        "subStats": "CRIT Rate, CRIT DMG, HP%, PEN, Flat HP"
       }
     },
     {
@@ -355,15 +360,15 @@
       "role": "Stun",
       "element": "Fire",
       "faction": "Yunkui Summit",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/ju-fufu",
       "banners": [
         { "name": "Fu-rocious Feline", "version": "2.0", "phase": "II", "type": "debut", "startDate": "2025-06-25", "endDate": "2025-07-15" },
         { "name": "Fu-rocious Feline", "version": "2.3", "phase": "II", "type": "rerun", "startDate": "2025-11-05", "endDate": "2025-11-25" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 CRIT or ATK / Disk 5 Fire DMG or PEN Ratio / Disk 6 Impact",
+        "discs": ["King of the Summit 4-PC", "Shockstar Disco 2-PC"],
+        "mainStats": "Disk 4 ATK% / Disk 5 ATK% / Disk 6 Impact",
         "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
       }
     },
@@ -374,16 +379,16 @@
       "role": "Support",
       "element": "Physical",
       "faction": "Spook Shack",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/yuzuha",
       "banners": [
         { "name": "Whispered Tales", "version": "2.1", "phase": "I", "type": "debut", "startDate": "2025-07-15", "endDate": "2025-08-06" },
         { "name": "Whispered Tales", "version": "2.6", "phase": "II", "type": "rerun", "startDate": "2026-03-04", "endDate": "2026-03-23" }
       ],
       "build": {
-        "discs": ["Astral Voice 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 ATK or Anomaly Proficiency / Disk 5 Physical DMG or ATK / Disk 6 Energy Regen",
-        "subStats": "ATK%, Anomaly Proficiency, Energy Regen"
+        "discs": ["Astral Voice 4-PC", "Phaethon's Melody 2-PC"],
+        "mainStats": "Disk 4 ATK or Anomaly Proficiency / Disk 5 Physical DMG or ATK / Disk 6 Anomaly Mastery",
+        "subStats": "ATK%, Anomaly Proficiency, Anomaly Mastery, Energy Regen"
       }
     },
     {
@@ -393,14 +398,14 @@
       "role": "Anomaly",
       "element": "Physical",
       "faction": "Spook Shack",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/alice",
       "banners": [
         { "name": "Sworn to Noble Courage", "version": "2.1", "phase": "II", "type": "debut", "startDate": "2025-08-06", "endDate": "2025-09-03" },
         { "name": "Exclusive Rescreening", "version": "2.5", "phase": "II", "type": "rerun", "startDate": "2026-01-21", "endDate": "2026-02-05" }
       ],
       "build": {
-        "discs": ["Fanged Metal 4-PC", "Freedom Blues 2-PC"],
+        "discs": ["Fanged Metal 4-PC", "Phaethon's Melody 2-PC"],
         "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Physical DMG or PEN Ratio / Disk 6 Anomaly Mastery",
         "subStats": "Anomaly Proficiency, ATK%, PEN"
       }
@@ -412,15 +417,15 @@
       "role": "Attack",
       "element": "Electric",
       "faction": "OBOLS Squad",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/seed",
       "banners": [
         { "name": "Tearforged Blossoms", "version": "2.2", "phase": "I", "type": "debut", "startDate": "2025-09-03", "endDate": "2025-09-24" },
         { "name": "Tearforged Blossoms", "version": "2.7", "phase": "II", "type": "rerun", "startDate": "2026-04-15", "endDate": "2026-05-05" }
       ],
       "build": {
-        "discs": ["Thunder Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Dawn's Bloom 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -431,15 +436,15 @@
       "role": "Attack",
       "element": "Fire",
       "faction": "OBOLS Squad",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/orphie-and-magus",
       "banners": [
         { "name": "Wrathborn Duo", "version": "2.2", "phase": "II", "type": "debut", "startDate": "2025-09-24", "endDate": "2025-10-14" },
         { "name": "Wrathborn Duo", "version": "2.8", "phase": "II", "type": "rerun", "startDate": "2026-05-27", "endDate": "2026-06-16" }
       ],
       "build": {
-        "discs": ["Inferno Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Shadow Harmony 4-PC", "Moonlight Lullaby 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -450,16 +455,16 @@
       "role": "Support",
       "element": "Ether",
       "faction": "Krampus Compliance Authority",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/lucia",
       "banners": [
         { "name": "Wandering Night Lantern", "version": "2.3", "phase": "I", "type": "debut", "startDate": "2025-10-14", "endDate": "2025-11-05" },
         { "name": "Wandering Night Lantern", "version": "2.8", "phase": "I", "type": "rerun", "startDate": "2026-05-05", "endDate": "2026-05-27" }
       ],
       "build": {
-        "discs": ["Astral Voice 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 ATK / Disk 5 ATK or Ether DMG / Disk 6 Energy Regen",
-        "subStats": "ATK%, Energy Regen, CRIT Rate"
+        "discs": ["Moonlight Lullaby 4-PC", "Swing Jazz 2-PC"],
+        "mainStats": "Disk 4 HP% / Disk 5 HP% / Disk 6 HP%",
+        "subStats": "HP%, Flat HP, Energy Regen"
       }
     },
     {
@@ -469,16 +474,16 @@
       "role": "Rupture",
       "element": "Ice",
       "faction": "Krampus Compliance Authority",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/yidhari",
       "banners": [
         { "name": "Alone in a Shared Dream", "version": "2.3", "phase": "II", "type": "debut", "startDate": "2025-11-05", "endDate": "2025-11-25" },
         { "name": "Alone in a Shared Dream", "version": "2.7", "phase": "I", "type": "rerun", "startDate": "2026-03-23", "endDate": "2026-04-15" }
       ],
       "build": {
-        "discs": ["Polar Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 ATK",
-        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
+        "discs": ["Yunkui Tales 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Ice DMG or PEN Ratio / Disk 6 HP%",
+        "subStats": "CRIT Rate, CRIT DMG, HP%, PEN"
       }
     },
     {
@@ -488,14 +493,14 @@
       "role": "Stun",
       "element": "Physical",
       "faction": "Krampus Compliance Authority",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/dialyn",
       "banners": [
         { "name": "Voice of the Once-Spoken", "version": "2.4", "phase": "I", "type": "debut", "startDate": "2025-11-25", "endDate": "2025-12-17" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 CRIT or ATK / Disk 5 Physical DMG or PEN Ratio / Disk 6 Impact",
+        "discs": ["King of the Summit 4-PC", "Shockstar Disco 2-PC"],
+        "mainStats": "Disk 4 CRIT / Disk 5 Physical DMG or ATK% / Disk 6 Impact or Energy Regen",
         "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
       }
     },
@@ -512,17 +517,17 @@
         { "name": "Through Night's Inferno", "version": "2.4", "phase": "II", "type": "debut", "startDate": "2025-12-17", "endDate": "2025-12-29" }
       ],
       "build": {
-        "discs": ["Inferno Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 ATK",
-        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
+        "discs": ["Yunkui Tales 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 HP%",
+        "subStats": "CRIT Rate, CRIT DMG, HP%, PEN"
       }
     },
     {
       "id": "ye-shunguang",
       "name": "Ye Shunguang",
       "rank": "S",
-      "role": "Support",
-      "element": "Auric Ink",
+      "role": "Attack",
+      "element": "Honed Edge",
       "faction": "Yunkui Summit",
       "reviewStatus": "draft",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/ye-shunguang",
@@ -531,46 +536,46 @@
         { "name": "Light Upon Fingertips", "version": "3.0", "phase": "I", "type": "rerun", "startDate": "2026-06-16", "endDate": "2026-07-08" }
       ],
       "build": {
-        "discs": ["Astral Voice 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 ATK / Disk 5 ATK or Auric Ink DMG / Disk 6 Energy Regen",
-        "subStats": "ATK%, Energy Regen, CRIT Rate"
+        "discs": ["White Water Ballad 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 ATK% or Physical DMG / Disk 6 ATK%",
+        "subStats": "ATK%, CRIT DMG, CRIT Rate"
       }
     },
     {
       "id": "zhao",
       "name": "Zhao",
       "rank": "S",
-      "role": "Attack",
-      "element": "Physical",
-      "faction": "Yunkui Summit",
-      "reviewStatus": "draft",
-      "sourceUrl": "https://www.prydwen.gg/zenless/characters/zhao",
+      "role": "Defense",
+      "element": "Ice",
+      "faction": "Krampus Compliance Authority",
+      "reviewStatus": "verified",
+      "sourceUrl": "https://zenless-zone-zero.fandom.com/wiki/Zhao",
       "banners": [
         { "name": "Priceless Heart", "version": "2.5", "phase": "I", "type": "debut", "startDate": "2025-12-29", "endDate": "2026-02-05" }
       ],
       "build": {
-        "discs": ["Fanged Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Physical DMG or PEN Ratio / Disk 6 ATK",
-        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
+        "discs": ["Astral Voice 4-PC", "Yunkui Tales 2-PC"],
+        "mainStats": "Disk 4 HP% / Disk 5 HP% / Disk 6 HP% or Energy Regen",
+        "subStats": "HP%, Flat HP"
       }
     },
     {
       "id": "sunna",
       "name": "Sunna",
       "rank": "S",
-      "role": "Stun",
-      "element": "Ether",
-      "faction": "Silver Squad",
-      "reviewStatus": "draft",
+      "role": "Support",
+      "element": "Physical",
+      "faction": "Angels of Delusion",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/sunna",
       "banners": [
         { "name": "Whimsy in Triple Meter", "version": "2.6", "phase": "I", "type": "debut", "startDate": "2026-02-05", "endDate": "2026-03-03" },
         { "name": "Whimsy in Triple Meter", "version": "3.0", "phase": "II", "type": "rerun", "startDate": "2026-07-08", "endDate": "2026-07-28" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 CRIT or ATK / Disk 5 Ether DMG or PEN Ratio / Disk 6 Impact",
-        "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
+        "discs": ["Moonlight Lullaby 4-PC", "Swing Jazz 2-PC"],
+        "mainStats": "Disk 4 ATK% / Disk 5 ATK% / Disk 6 Energy Regen",
+        "subStats": "ATK%, Flat ATK"
       }
     },
     {
@@ -579,15 +584,15 @@
       "rank": "S",
       "role": "Anomaly",
       "element": "Ether",
-      "faction": "Silver Squad",
-      "reviewStatus": "draft",
+      "faction": "Angels of Delusion",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/aria",
       "banners": [
         { "name": "Neon Angel", "version": "2.6", "phase": "II", "type": "debut", "startDate": "2026-03-04", "endDate": "2026-03-23" }
       ],
       "build": {
-        "discs": ["Chaotic Metal 4-PC", "Freedom Blues 2-PC"],
-        "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Ether DMG or PEN Ratio / Disk 6 Anomaly Mastery",
+        "discs": ["Shining Aria 4-PC", "Phaethon's Melody 2-PC"],
+        "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Ether DMG or ATK% / Disk 6 Anomaly Mastery",
         "subStats": "Anomaly Proficiency, ATK%, PEN"
       }
     },
@@ -598,15 +603,15 @@
       "role": "Stun",
       "element": "Ether",
       "faction": "Angels of Delusion",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/nangong-yu",
       "banners": [
         { "name": "Axiom of Captivation", "version": "2.7", "phase": "I", "type": "debut", "startDate": "2026-03-23", "endDate": "2026-04-15" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 CRIT or ATK / Disk 5 Ether DMG or PEN Ratio / Disk 6 Impact",
-        "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
+        "discs": ["Phaethon's Melody 4-PC", "Freedom Blues 2-PC"],
+        "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Ether DMG or PEN Ratio / Disk 6 Anomaly Mastery",
+        "subStats": "ATK%, Flat ATK, Anomaly Proficiency, PEN"
       }
     },
     {
@@ -614,16 +619,16 @@
       "name": "Cissia",
       "rank": "S",
       "role": "Rupture",
-      "element": "Physical",
+      "element": "Electric",
       "faction": "Metropolitan Order Division",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/cissia",
       "banners": [
         { "name": "Evolution of Gluttony", "version": "2.7", "phase": "II", "type": "debut", "startDate": "2026-04-15", "endDate": "2026-05-05" }
       ],
       "build": {
-        "discs": ["Fanged Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Physical DMG or PEN Ratio / Disk 6 ATK",
+        "discs": ["Dawn's Bloom 4-PC", "Moonlight Lullaby 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Electric DMG or PEN Ratio or ATK% / Disk 6 ATK%",
         "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
       }
     },
@@ -634,15 +639,15 @@
       "role": "Anomaly",
       "element": "Ice",
       "faction": "Krampus Compliance Authority",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/promeia",
       "banners": [
         { "name": "Cold Rain Wanes in the Night", "version": "2.8", "phase": "I", "type": "debut", "startDate": "2026-05-05", "endDate": "2026-05-27" }
       ],
       "build": {
-        "discs": ["Polar Metal 4-PC", "Freedom Blues 2-PC"],
+        "discs": ["Notes From the Chained 4-PC", "Phaethon's Melody 2-PC"],
         "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Ice DMG or PEN Ratio / Disk 6 Anomaly Mastery",
-        "subStats": "Anomaly Proficiency, ATK%, CRIT Rate"
+        "subStats": "Anomaly Proficiency, ATK%"
       }
     },
     {
@@ -652,15 +657,15 @@
       "role": "Rupture",
       "element": "Physical",
       "faction": "Cunning Hares",
-      "reviewStatus": "draft",
+      "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/billy-starlight",
       "banners": [
         { "name": "Starlight, Shine Bright!", "version": "2.8", "phase": "II", "type": "debut", "startDate": "2026-05-27", "endDate": "2026-06-16" }
       ],
       "build": {
-        "discs": ["Fanged Metal 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Physical DMG or PEN Ratio / Disk 6 ATK",
-        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN"
+        "discs": ["Yunkui Tales 4-PC", "Branch & Blade Song 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Physical DMG or PEN Ratio or HP% / Disk 6 HP%",
+        "subStats": "CRIT Rate, CRIT DMG, HP%, PEN"
       }
     },
     {
@@ -676,8 +681,8 @@
         { "name": "Graceful Gale", "version": "3.0", "phase": "I", "type": "debut", "startDate": "2026-06-16", "endDate": "2026-07-08" }
       ],
       "build": {
-        "discs": ["Freedom Blues 4-PC", "Chaos Jazz 2-PC"],
-        "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Wind DMG or PEN Ratio / Disk 6 Anomaly Mastery",
+        "discs": ["Wuthering Salon 4-PC", "Moonlight Lullaby 2-PC"],
+        "mainStats": "Disk 4 Anomaly Proficiency / Disk 5 Wind DMG or PEN Ratio / Disk 6 Anomaly Mastery or Energy Regen",
         "subStats": "Anomaly Proficiency, ATK%, PEN"
       }
     },
@@ -694,9 +699,9 @@
         { "name": "Outlier of Prodigies", "version": "3.0", "phase": "II", "type": "debut", "startDate": "2026-07-08", "endDate": "2026-07-28" }
       ],
       "build": {
-        "discs": ["Shockstar Disco 4-PC", "Woodpecker Electro 2-PC"],
-        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 Fire DMG or PEN Ratio / Disk 6 Impact",
-        "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
+        "discs": ["King of the Summit 4-PC", "Woodpecker Electro 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate / Disk 5 Fire DMG or PEN Ratio or ATK% / Disk 6 Impact or Energy Regen",
+        "subStats": "Impact, CRIT Rate, ATK%"
       }
     }
   ]
