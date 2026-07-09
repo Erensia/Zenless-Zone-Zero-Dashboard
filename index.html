@@ -13,7 +13,7 @@
           <span class="brand-mark">Z</span>
           <span>
             <strong>ZZZ Agent Dashboard</strong>
-            <small>Builds · Banners · Planning</small>
+            <small>Builds / Banners / Planning</small>
           </span>
         </a>
         <nav class="topnav" aria-label="Primary">
@@ -27,15 +27,16 @@
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
             <p class="eyebrow">New Eridu Operations Desk</p>
-            <h1 id="hero-title">빌드와 복각 흐름을 한 화면에서 정리하는 ZZZ 대시보드</h1>
+            <h1 id="hero-title">ZZZ agent rerun and build tracker</h1>
             <p class="hero-text">
-              캐릭터 픽업 히스토리, 디스크 세팅, 육성 우선순위를 함께 보는 정적 웹앱 콘셉트입니다.
-              지금은 UI 골격과 샘플 데이터 중심으로 구성했습니다.
+              Limited S-rank agents, recent pickup history, and draft Drive Disc recommendations are separated into
+              JSON data so the table can be reviewed and corrected without touching the UI code.
             </p>
             <div class="hero-actions">
-              <a class="primary-action" href="#agents">캐릭터 보기</a>
-              <a class="secondary-action" href="#reruns">복각표 보기</a>
+              <a class="primary-action" href="#agents">Open agents</a>
+              <a class="secondary-action" href="#reruns">Check reruns</a>
             </div>
+            <p class="data-updated" id="data-updated"></p>
           </div>
 
           <aside class="hero-panel" aria-label="Dashboard summary">
@@ -45,11 +46,11 @@
             </div>
             <div class="status-row">
               <span>Next watchlist</span>
-              <strong>Qingyi</strong>
+              <strong id="next-watch">-</strong>
             </div>
             <div class="status-row">
-              <span>Build gaps</span>
-              <strong>3 open</strong>
+              <span>Build drafts</span>
+              <strong id="build-gaps">-</strong>
             </div>
           </aside>
         </section>
@@ -57,30 +58,30 @@
         <section class="overview" aria-label="Highlights">
           <article>
             <span class="metric-label">Longest gap</span>
-            <strong>168 days</strong>
-            <p>Ellen 복각 감시 샘플 지표</p>
+            <strong id="longest-gap">-</strong>
+            <p id="longest-gap-note">Loading banner history</p>
           </article>
           <article>
             <span class="metric-label">Most used slot</span>
-            <strong>Crit Rate</strong>
-            <p>4번 디스크 추천 주옵 경향</p>
+            <strong>CRIT / ATK</strong>
+            <p>Common offensive baseline across the draft build table.</p>
           </article>
           <article>
             <span class="metric-label">Priority farm</span>
-            <strong>Shockstar Disco</strong>
-            <p>격파 캐릭터 공용 파밍 후보</p>
+            <strong id="priority-farm">-</strong>
+            <p id="priority-farm-note">Loading Drive Disc data</p>
           </article>
         </section>
 
         <section class="toolbar" aria-label="Agent filters">
           <div>
             <p class="section-kicker">Agent Index</p>
-            <h2 id="agents">캐릭터 빌드 보드</h2>
+            <h2 id="agents">Agents and draft builds</h2>
           </div>
           <div class="controls">
             <label class="search-field">
               <span>Search</span>
-              <input id="search-input" type="search" placeholder="캐릭터, 속성, 진영 검색" />
+              <input id="search-input" type="search" placeholder="Agent, role, element, disc" />
             </label>
             <div class="segmented" role="group" aria-label="Role filter">
               <button class="is-active" type="button" data-role="All">All</button>
@@ -88,6 +89,8 @@
               <button type="button" data-role="Stun">Stun</button>
               <button type="button" data-role="Anomaly">Anomaly</button>
               <button type="button" data-role="Support">Support</button>
+              <button type="button" data-role="Defense">Defense</button>
+              <button type="button" data-role="Rupture">Rupture</button>
             </div>
           </div>
         </section>
@@ -98,7 +101,7 @@
           <div class="timeline-section" id="reruns">
             <div class="section-heading">
               <p class="section-kicker">Signal Search</p>
-              <h2>복각 주기 타임라인</h2>
+              <h2>Rerun age timeline</h2>
             </div>
             <div class="timeline" id="timeline"></div>
           </div>
@@ -106,24 +109,24 @@
           <aside class="planner" id="planner" aria-label="Build planner">
             <div class="section-heading">
               <p class="section-kicker">Planner</p>
-              <h2>육성 우선순위</h2>
+              <h2>Review checklist</h2>
             </div>
             <div class="planner-stack">
               <label class="check-item">
                 <input type="checkbox" checked />
-                <span>주력 딜러 4세트 완성</span>
+                <span>Confirm banner date ranges against in-game notices or official posts.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>격파 캐릭터 충격력 주옵 확보</span>
+                <span>Verify each Drive Disc 4-piece and 2-piece recommendation.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>지원 캐릭터 에너지 회복 세팅</span>
+                <span>Check main-stat options for Disk 4, Disk 5, and Disk 6.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>다음 픽업 대비 재화 계산</span>
+                <span>Mark reviewed agents as verified in data/agents.json.</span>
               </label>
             </div>
           </aside>
