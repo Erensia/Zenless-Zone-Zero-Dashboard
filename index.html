@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZZZ Agent Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" aria-label="Global">
+        <a class="brand" href="#" aria-label="ZZZ Agent Dashboard home">
+          <span class="brand-mark">Z</span>
+          <span>
+            <strong>ZZZ Agent Dashboard</strong>
+            <small>Builds · Banners · Planning</small>
+          </span>
+        </a>
+        <nav class="topnav" aria-label="Primary">
+          <a href="#agents">Agents</a>
+          <a href="#reruns">Reruns</a>
+          <a href="#planner">Planner</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">New Eridu Operations Desk</p>
+            <h1 id="hero-title">빌드와 복각 흐름을 한 화면에서 정리하는 ZZZ 대시보드</h1>
+            <p class="hero-text">
+              캐릭터 픽업 히스토리, 디스크 세팅, 육성 우선순위를 함께 보는 정적 웹앱 콘셉트입니다.
+              지금은 UI 골격과 샘플 데이터 중심으로 구성했습니다.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-action" href="#agents">캐릭터 보기</a>
+              <a class="secondary-action" href="#reruns">복각표 보기</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Dashboard summary">
+            <div class="status-row">
+              <span>Tracked agents</span>
+              <strong id="agent-count">0</strong>
+            </div>
+            <div class="status-row">
+              <span>Next watchlist</span>
+              <strong>Qingyi</strong>
+            </div>
+            <div class="status-row">
+              <span>Build gaps</span>
+              <strong>3 open</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="overview" aria-label="Highlights">
+          <article>
+            <span class="metric-label">Longest gap</span>
+            <strong>168 days</strong>
+            <p>Ellen 복각 감시 샘플 지표</p>
+          </article>
+          <article>
+            <span class="metric-label">Most used slot</span>
+            <strong>Crit Rate</strong>
+            <p>4번 디스크 추천 주옵 경향</p>
+          </article>
+          <article>
+            <span class="metric-label">Priority farm</span>
+            <strong>Shockstar Disco</strong>
+            <p>격파 캐릭터 공용 파밍 후보</p>
+          </article>
+        </section>
+
+        <section class="toolbar" aria-label="Agent filters">
+          <div>
+            <p class="section-kicker">Agent Index</p>
+            <h2 id="agents">캐릭터 빌드 보드</h2>
+          </div>
+          <div class="controls">
+            <label class="search-field">
+              <span>Search</span>
+              <input id="search-input" type="search" placeholder="캐릭터, 속성, 진영 검색" />
+            </label>
+            <div class="segmented" role="group" aria-label="Role filter">
+              <button class="is-active" type="button" data-role="All">All</button>
+              <button type="button" data-role="Attack">Attack</button>
+              <button type="button" data-role="Stun">Stun</button>
+              <button type="button" data-role="Anomaly">Anomaly</button>
+              <button type="button" data-role="Support">Support</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="agent-grid" id="agent-grid" aria-label="Agent cards"></section>
+
+        <section class="split-layout">
+          <div class="timeline-section" id="reruns">
+            <div class="section-heading">
+              <p class="section-kicker">Signal Search</p>
+              <h2>복각 주기 타임라인</h2>
+            </div>
+            <div class="timeline" id="timeline"></div>
+          </div>
+
+          <aside class="planner" id="planner" aria-label="Build planner">
+            <div class="section-heading">
+              <p class="section-kicker">Planner</p>
+              <h2>육성 우선순위</h2>
+            </div>
+            <div class="planner-stack">
+              <label class="check-item">
+                <input type="checkbox" checked />
+                <span>주력 딜러 4세트 완성</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>격파 캐릭터 충격력 주옵 확보</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>지원 캐릭터 에너지 회복 세팅</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>다음 픽업 대비 재화 계산</span>
+              </label>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
