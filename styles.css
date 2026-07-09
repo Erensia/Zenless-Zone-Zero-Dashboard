@@ -59,6 +59,12 @@ input {
   min-height: 76px;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -111,6 +117,31 @@ input {
 .topnav a:hover {
   color: var(--text);
   background: var(--panel);
+}
+
+.language-switch {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  background: rgba(8, 11, 13, 0.48);
+  backdrop-filter: blur(18px);
+}
+
+.language-switch button {
+  min-width: 42px;
+  height: 38px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 850;
+}
+
+.language-switch button.is-active {
+  background: var(--yellow);
+  color: #111416;
 }
 
 .hero {
@@ -598,6 +629,12 @@ h2 {
     padding: 16px 0;
   }
 
+  .topbar-actions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
   .topnav {
     width: 100%;
   }
@@ -605,6 +642,10 @@ h2 {
   .topnav a {
     flex: 1;
     text-align: center;
+  }
+
+  .language-switch {
+    align-self: flex-end;
   }
 
   .hero {

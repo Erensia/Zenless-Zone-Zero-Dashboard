@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "locale": "ko",
+    "source": "data/agents.json",
+    "notes": [
+      "한국어로 표시할 값만 채우면 됩니다. 빈 문자열은 data/agents.json 원문 또는 앱 내장 UI 용어로 자동 대체됩니다.",
+      "terms.discs, terms.banners, terms.factions는 여러 에이전트가 공유하는 공통 번역입니다.",
+      "agents.<id> 안의 값은 공통 번역보다 우선 적용됩니다. 검수한 빌드 설명문은 agents.<id>.build.mainStats와 agents.<id>.build.subStats에 넣으면 됩니다."
+    ]
+  },
+  "terms": {
+    "factions": {
+      "Victoria Housekeeping Co.": "",
+      "Criminal Investigation Special Response Team": "",
+      "Sons of Calydon": "",
+      "Hollow Special Operations Section 6": "",
+      "Stars of Lyra": "",
+      "Silver Squad": "",
+      "OBOLS Squad": "",
+      "Mockingbird": "",
+      "Yunkui Summit": "",
+      "Spook Shack": "",
+      "Krampus Compliance Authority": "",
+      "Angels of Delusion": "",
+      "Metropolitan Order Division": "",
+      "Cunning Hares": "",
+      "External Strategy Department": ""
+    },
+    "banners": {
+      "Mellow Waveride": "",
+      "Unswerving Bullet": "",
+      "Untainted Jade": "",
+      "No Match Found": "",
+      "Ember-Crowned Overlord": "",
+      "Born to Burn": "",
+      "Moonlit Serenity": "",
+      "Champion of Embers": "",
+      "Honed Blade of Reflection": "",
+      "Per Aspera": "",
+      "Thousand Melodies": "",
+      "Exclusive Rescreening": "",
+      "Web of Light and Shadow": "",
+      "Electric Reflection": "",
+      "Out of Sight": "",
+      "Sights of Asphodel": "",
+      "Soar Into the Gentle Night": "",
+      "As Yesterday Dies": "",
+      "Lonely Wayfarer Beyond": "",
+      "Fu-rocious Feline": "",
+      "Whispered Tales": "",
+      "Sworn to Noble Courage": "",
+      "Tearforged Blossoms": "",
+      "Wrathborn Duo": "",
+      "Wandering Night Lantern": "",
+      "Alone in a Shared Dream": "",
+      "Voice of the Once-Spoken": "",
+      "Through Night's Inferno": "",
+      "Light Upon Fingertips": "",
+      "Priceless Heart": "",
+      "Whimsy in Triple Meter": "",
+      "Neon Angel": "",
+      "Axiom of Captivation": "",
+      "Evolution of Gluttony": "",
+      "Cold Rain Wanes in the Night": "",
+      "Starlight, Shine Bright!": "",
+      "Graceful Gale": "",
+      "Outlier of Prodigies": ""
+    },
+    "discs": {
+      "Puffer Electro": "",
+      "Woodpecker Electro": "",
+      "Chaotic Metal": "",
+      "Shockstar Disco": "",
+      "Swing Jazz": "",
+      "Fanged Metal": "",
+      "Freedom Blues": "",
+      "Proto Punk": "",
+      "Chaos Jazz": "",
+      "Branch & Blade Song": "",
+      "Shadow Harmony": "",
+      "Astral Voice": "",
+      "Phaethon's Melody": "",
+      "Hormone Punk": "",
+      "Yunkui Tales": "",
+      "King of the Summit": "",
+      "Dawn's Bloom": "",
+      "Moonlight Lullaby": "",
+      "White Water Ballad": "",
+      "Shining Aria": "",
+      "Notes From the Chained": "",
+      "Wuthering Salon": ""
+    }
+  },
+  "agents": {
+    "ellen-joe": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Mellow Waveride": ""
+      },
+      "build": {
+        "discs": {
+          "Puffer Electro 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "zhu-yuan": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Unswerving Bullet": ""
+      },
+      "build": {
+        "discs": {
+          "Chaotic Metal 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "qingyi": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Untainted Jade": ""
+      },
+      "build": {
+        "discs": {
+          "Shockstar Disco 4-PC": "",
+          "Swing Jazz 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "jane-doe": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "No Match Found": ""
+      },
+      "build": {
+        "discs": {
+          "Fanged Metal 4-PC": "",
+          "Freedom Blues 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "caesar-king": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Ember-Crowned Overlord": ""
+      },
+      "build": {
+        "discs": {
+          "Proto Punk 4-PC": "",
+          "Shockstar Disco 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "burnice-white": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Born to Burn": ""
+      },
+      "build": {
+        "discs": {
+          "Chaos Jazz 4-PC": "",
+          "Freedom Blues 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "tsukishiro-yanagi": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Moonlit Serenity": ""
+      },
+      "build": {
+        "discs": {
+          "Chaos Jazz 4-PC": "",
+          "Freedom Blues 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "lighter": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Champion of Embers": ""
+      },
+      "build": {
+        "discs": {
+          "Shockstar Disco 4-PC": "",
+          "Swing Jazz 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "hoshimi-miyabi": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Honed Blade of Reflection": ""
+      },
+      "build": {
+        "discs": {
+          "Branch & Blade Song 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "asaba-harumasa": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Per Aspera": ""
+      },
+      "build": {
+        "discs": {
+          "Shadow Harmony 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "astra-yao": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Thousand Melodies": "",
+        "Exclusive Rescreening": ""
+      },
+      "build": {
+        "discs": {
+          "Astral Voice 4-PC": "",
+          "Swing Jazz 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "evelyn-chevalier": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Web of Light and Shadow": ""
+      },
+      "build": {
+        "discs": {
+          "Woodpecker Electro 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "soldier-0-anby": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Electric Reflection": "",
+        "Exclusive Rescreening": ""
+      },
+      "build": {
+        "discs": {
+          "Shadow Harmony 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "trigger": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Out of Sight": "",
+        "Sights of Asphodel": ""
+      },
+      "build": {
+        "discs": {
+          "Shadow Harmony 4-PC": "",
+          "Shockstar Disco 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "vivian": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Soar Into the Gentle Night": ""
+      },
+      "build": {
+        "discs": {
+          "Phaethon's Melody 4-PC": "",
+          "Freedom Blues 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "hugo-vlad": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "As Yesterday Dies": ""
+      },
+      "build": {
+        "discs": {
+          "Hormone Punk 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "yixuan": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Lonely Wayfarer Beyond": ""
+      },
+      "build": {
+        "discs": {
+          "Yunkui Tales 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "ju-fufu": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Fu-rocious Feline": ""
+      },
+      "build": {
+        "discs": {
+          "King of the Summit 4-PC": "",
+          "Shockstar Disco 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "ukinami-yuzuha": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Whispered Tales": ""
+      },
+      "build": {
+        "discs": {
+          "Astral Voice 4-PC": "",
+          "Phaethon's Melody 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "alice-thymefield": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Sworn to Noble Courage": "",
+        "Exclusive Rescreening": ""
+      },
+      "build": {
+        "discs": {
+          "Fanged Metal 4-PC": "",
+          "Phaethon's Melody 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "seed": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Tearforged Blossoms": ""
+      },
+      "build": {
+        "discs": {
+          "Dawn's Bloom 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "orphie-and-magus": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Wrathborn Duo": ""
+      },
+      "build": {
+        "discs": {
+          "Shadow Harmony 4-PC": "",
+          "Moonlight Lullaby 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "lucia": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Wandering Night Lantern": ""
+      },
+      "build": {
+        "discs": {
+          "Moonlight Lullaby 4-PC": "",
+          "Swing Jazz 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "yidhari": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Alone in a Shared Dream": ""
+      },
+      "build": {
+        "discs": {
+          "Yunkui Tales 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "dialyn": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Voice of the Once-Spoken": ""
+      },
+      "build": {
+        "discs": {
+          "King of the Summit 4-PC": "",
+          "Shockstar Disco 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "banyue": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Through Night's Inferno": ""
+      },
+      "build": {
+        "discs": {
+          "Yunkui Tales 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "ye-shunguang": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Light Upon Fingertips": ""
+      },
+      "build": {
+        "discs": {
+          "White Water Ballad 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "zhao": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Priceless Heart": ""
+      },
+      "build": {
+        "discs": {
+          "Astral Voice 4-PC": "",
+          "Yunkui Tales 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "sunna": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Whimsy in Triple Meter": ""
+      },
+      "build": {
+        "discs": {
+          "Moonlight Lullaby 4-PC": "",
+          "Swing Jazz 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "aria": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Neon Angel": ""
+      },
+      "build": {
+        "discs": {
+          "Shining Aria 4-PC": "",
+          "Phaethon's Melody 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "nangong-yu": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Axiom of Captivation": ""
+      },
+      "build": {
+        "discs": {
+          "Phaethon's Melody 4-PC": "",
+          "Freedom Blues 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "cissia": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Evolution of Gluttony": ""
+      },
+      "build": {
+        "discs": {
+          "Dawn's Bloom 4-PC": "",
+          "Moonlight Lullaby 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "promeia": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Cold Rain Wanes in the Night": ""
+      },
+      "build": {
+        "discs": {
+          "Notes From the Chained 4-PC": "",
+          "Phaethon's Melody 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "billy-starlight": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Starlight, Shine Bright!": ""
+      },
+      "build": {
+        "discs": {
+          "Yunkui Tales 4-PC": "",
+          "Branch & Blade Song 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "velina": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Graceful Gale": ""
+      },
+      "build": {
+        "discs": {
+          "Wuthering Salon 4-PC": "",
+          "Moonlight Lullaby 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    },
+    "norma": {
+      "name": "",
+      "role": "",
+      "element": "",
+      "faction": "",
+      "reviewStatus": "",
+      "banners": {
+        "Outlier of Prodigies": ""
+      },
+      "build": {
+        "discs": {
+          "King of the Summit 4-PC": "",
+          "Woodpecker Electro 2-PC": ""
+        },
+        "mainStats": "",
+        "subStats": ""
+      }
+    }
+  }
+}

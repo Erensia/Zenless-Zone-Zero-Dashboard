@@ -8,82 +8,93 @@
   </head>
   <body>
     <div class="site-shell">
-      <header class="topbar" aria-label="Global">
-        <a class="brand" href="#" aria-label="ZZZ Agent Dashboard home">
+      <header class="topbar" aria-label="Global" data-i18n-aria-label="aria.globalHeader">
+        <a class="brand" href="#" aria-label="ZZZ Agent Dashboard home" data-i18n-aria-label="aria.homeLink">
           <span class="brand-mark">Z</span>
           <span>
-            <strong>ZZZ Agent Dashboard</strong>
-            <small>Builds / Banners / Planning</small>
+            <strong data-i18n="brand.title">ZZZ Agent Dashboard</strong>
+            <small data-i18n="brand.subtitle">Builds / Banners / Planning</small>
           </span>
         </a>
-        <nav class="topnav" aria-label="Primary">
-          <a href="#agents">Agents</a>
-          <a href="#reruns">Reruns</a>
-          <a href="#planner">Planner</a>
-        </nav>
+        <div class="topbar-actions">
+          <nav class="topnav" aria-label="Primary" data-i18n-aria-label="aria.primaryNav">
+            <a href="#agents" data-i18n="nav.agents">Agents</a>
+            <a href="#reruns" data-i18n="nav.reruns">Reruns</a>
+            <a href="#planner" data-i18n="nav.planner">Planner</a>
+          </nav>
+          <div class="language-switch" role="group" aria-label="Language" data-i18n-aria-label="aria.languageSelector">
+            <button class="is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+          </div>
+        </div>
       </header>
 
       <main>
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
-            <p class="eyebrow">New Eridu Operations Desk</p>
-            <h1 id="hero-title">ZZZ agent rerun and build tracker</h1>
-            <p class="hero-text">
+            <p class="eyebrow" data-i18n="hero.eyebrow">New Eridu Operations Desk</p>
+            <h1 id="hero-title" data-i18n="hero.title">ZZZ agent rerun and build tracker</h1>
+            <p class="hero-text" data-i18n="hero.text">
               Limited S-rank agents, recent pickup history, and draft Drive Disc recommendations are separated into
               JSON data so the table can be reviewed and corrected without touching the UI code.
             </p>
             <div class="hero-actions">
-              <a class="primary-action" href="#agents">Open agents</a>
-              <a class="secondary-action" href="#reruns">Check reruns</a>
+              <a class="primary-action" href="#agents" data-i18n="hero.primaryAction">Open agents</a>
+              <a class="secondary-action" href="#reruns" data-i18n="hero.secondaryAction">Check reruns</a>
             </div>
             <p class="data-updated" id="data-updated"></p>
           </div>
 
-          <aside class="hero-panel" aria-label="Dashboard summary">
+          <aside class="hero-panel" aria-label="Dashboard summary" data-i18n-aria-label="aria.dashboardSummary">
             <div class="status-row">
-              <span>Tracked agents</span>
+              <span data-i18n="summary.trackedAgents">Tracked agents</span>
               <strong id="agent-count">0</strong>
             </div>
             <div class="status-row">
-              <span>Next watchlist</span>
+              <span data-i18n="summary.nextWatchlist">Next watchlist</span>
               <strong id="next-watch">-</strong>
             </div>
             <div class="status-row">
-              <span>Build drafts</span>
+              <span data-i18n="summary.buildDrafts">Build drafts</span>
               <strong id="build-gaps">-</strong>
             </div>
           </aside>
         </section>
 
-        <section class="overview" aria-label="Highlights">
+        <section class="overview" aria-label="Highlights" data-i18n-aria-label="aria.highlights">
           <article>
-            <span class="metric-label">Longest gap</span>
+            <span class="metric-label" data-i18n="overview.longestGap">Longest gap</span>
             <strong id="longest-gap">-</strong>
-            <p id="longest-gap-note">Loading banner history</p>
+            <p id="longest-gap-note" data-i18n="overview.loadingBanner">Loading banner history</p>
           </article>
           <article>
-            <span class="metric-label">Most used slot</span>
+            <span class="metric-label" data-i18n="overview.mostUsedSlot">Most used slot</span>
             <strong>CRIT / ATK</strong>
-            <p>Common offensive baseline across the draft build table.</p>
+            <p data-i18n="overview.commonBaseline">Common offensive baseline across the draft build table.</p>
           </article>
           <article>
-            <span class="metric-label">Priority farm</span>
+            <span class="metric-label" data-i18n="overview.priorityFarm">Priority farm</span>
             <strong id="priority-farm">-</strong>
-            <p id="priority-farm-note">Loading Drive Disc data</p>
+            <p id="priority-farm-note" data-i18n="overview.loadingDisc">Loading Drive Disc data</p>
           </article>
         </section>
 
-        <section class="toolbar" aria-label="Agent filters">
+        <section class="toolbar" aria-label="Agent filters" data-i18n-aria-label="aria.agentFilters">
           <div>
-            <p class="section-kicker">Agent Index</p>
-            <h2 id="agents">Agents and draft builds</h2>
+            <p class="section-kicker" data-i18n="agents.kicker">Agent Index</p>
+            <h2 id="agents" data-i18n="agents.title">Agents and draft builds</h2>
           </div>
           <div class="controls">
             <label class="search-field">
-              <span>Search</span>
-              <input id="search-input" type="search" placeholder="Agent, role, element, disc" />
+              <span data-i18n="filters.search">Search</span>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Agent, role, element, disc"
+                data-i18n-placeholder="filters.searchPlaceholder"
+              />
             </label>
-            <div class="segmented" role="group" aria-label="Role filter">
+            <div class="segmented" role="group" aria-label="Role filter" data-i18n-aria-label="aria.roleFilter">
               <button class="is-active" type="button" data-role="All">All</button>
               <button type="button" data-role="Attack">Attack</button>
               <button type="button" data-role="Stun">Stun</button>
@@ -95,38 +106,38 @@
           </div>
         </section>
 
-        <section class="agent-grid" id="agent-grid" aria-label="Agent cards"></section>
+        <section class="agent-grid" id="agent-grid" aria-label="Agent cards" data-i18n-aria-label="aria.agentCards"></section>
 
         <section class="split-layout">
           <div class="timeline-section" id="reruns">
             <div class="section-heading">
-              <p class="section-kicker">Signal Search</p>
-              <h2>Rerun age timeline</h2>
+              <p class="section-kicker" data-i18n="timeline.kicker">Signal Search</p>
+              <h2 data-i18n="timeline.title">Rerun age timeline</h2>
             </div>
             <div class="timeline" id="timeline"></div>
           </div>
 
-          <aside class="planner" id="planner" aria-label="Build planner">
+          <aside class="planner" id="planner" aria-label="Build planner" data-i18n-aria-label="aria.buildPlanner">
             <div class="section-heading">
-              <p class="section-kicker">Planner</p>
-              <h2>Review checklist</h2>
+              <p class="section-kicker" data-i18n="planner.kicker">Planner</p>
+              <h2 data-i18n="planner.title">Review checklist</h2>
             </div>
             <div class="planner-stack">
               <label class="check-item">
                 <input type="checkbox" checked />
-                <span>Confirm banner date ranges against in-game notices or official posts.</span>
+                <span data-i18n="planner.checkBannerDates">Confirm banner date ranges against in-game notices or official posts.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>Verify each Drive Disc 4-piece and 2-piece recommendation.</span>
+                <span data-i18n="planner.checkDriveDiscs">Verify each Drive Disc 4-piece and 2-piece recommendation.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>Check main-stat options for Disk 4, Disk 5, and Disk 6.</span>
+                <span data-i18n="planner.checkMainStats">Check main-stat options for Disk 4, Disk 5, and Disk 6.</span>
               </label>
               <label class="check-item">
                 <input type="checkbox" />
-                <span>Mark reviewed agents as verified in data/agents.json.</span>
+                <span data-i18n="planner.markVerified">Mark reviewed agents as verified in data/agents.json.</span>
               </label>
             </div>
           </aside>
