@@ -83,7 +83,7 @@
       ],
       "build": {
         "discs": ["Shockstar Disco 4-PC", "Swing Jazz 2-PC"],
-        "mainStats": "Disk 4 CRIT or ATK / Disk 5 Electric DMG or PEN Ratio / Disk 6 Impact",
+        "mainStats": "Disk 4 CRIT or ATK% / Disk 5 Electric DMG or PEN Ratio / Disk 6 Impact",
         "subStats": "Impact, CRIT Rate, CRIT DMG, ATK%"
       }
     },
@@ -656,7 +656,7 @@
       "rank": "S",
       "role": "Rupture",
       "element": "Physical",
-      "faction": "Cunning Hares",
+      "faction": "Cunning Hares AKA Gentle House",
       "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/billy-starlight",
       "banners": [
@@ -674,7 +674,7 @@
       "rank": "S",
       "role": "Anomaly",
       "element": "Wind",
-      "faction": "External Strategy Department",
+      "faction": "Roscaelifer External Strategy Department",
       "reviewStatus": "draft",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/velina",
       "banners": [
@@ -692,7 +692,7 @@
       "rank": "S",
       "role": "Stun",
       "element": "Fire",
-      "faction": "External Strategy Department",
+      "faction": "Roscaelifer External Strategy Department",
       "reviewStatus": "draft",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/norma",
       "banners": [

@@ -11,322 +11,322 @@
   },
   "terms": {
     "factions": {
-      "Victoria Housekeeping Co.": "",
-      "Criminal Investigation Special Response Team": "",
-      "Sons of Calydon": "",
-      "Hollow Special Operations Section 6": "",
-      "Stars of Lyra": "",
-      "Silver Squad": "",
-      "OBOLS Squad": "",
-      "Mockingbird": "",
-      "Yunkui Summit": "",
-      "Spook Shack": "",
-      "Krampus Compliance Authority": "",
-      "Angels of Delusion": "",
-      "Metropolitan Order Division": "",
-      "Cunning Hares": "",
-      "External Strategy Department": ""
+      "Victoria Housekeeping Co.": "빅토리아 하우스키핑",
+      "Criminal Investigation Special Response Team": "형사특수팀",
+      "Sons of Calydon": "칼리돈의 자손",
+      "Hollow Special Operations Section 6": "대공동 6과",
+      "Stars of Lyra": "스타즈 오브 리라",
+      "Silver Squad": "실버 소대",
+      "OBOLS Squad": "오블로스 소대",
+      "Mockingbird": "모킹버드",
+      "Yunkui Summit": "운규산",
+      "Spook Shack": "괴담방",
+      "Krampus Compliance Authority": "크람푸스의 검은 가지",
+      "Angels of Delusion": "AOD",
+      "Metropolitan Order Division": "도시 관리부",
+      "Cunning Hares AKA Gentle House": "교활한 토끼굴",
+      "Roscaelifer External Strategy Department": "로스캘리퍼 외무전략국"
     },
     "banners": {
-      "Mellow Waveride": "",
-      "Unswerving Bullet": "",
-      "Untainted Jade": "",
-      "No Match Found": "",
-      "Ember-Crowned Overlord": "",
-      "Born to Burn": "",
-      "Moonlit Serenity": "",
-      "Champion of Embers": "",
-      "Honed Blade of Reflection": "",
-      "Per Aspera": "",
-      "Thousand Melodies": "",
-      "Exclusive Rescreening": "",
-      "Web of Light and Shadow": "",
-      "Electric Reflection": "",
-      "Out of Sight": "",
-      "Sights of Asphodel": "",
-      "Soar Into the Gentle Night": "",
-      "As Yesterday Dies": "",
-      "Lonely Wayfarer Beyond": "",
-      "Fu-rocious Feline": "",
-      "Whispered Tales": "",
-      "Sworn to Noble Courage": "",
-      "Tearforged Blossoms": "",
-      "Wrathborn Duo": "",
-      "Wandering Night Lantern": "",
-      "Alone in a Shared Dream": "",
-      "Voice of the Once-Spoken": "",
-      "Through Night's Inferno": "",
-      "Light Upon Fingertips": "",
-      "Priceless Heart": "",
-      "Whimsy in Triple Meter": "",
-      "Neon Angel": "",
-      "Axiom of Captivation": "",
-      "Evolution of Gluttony": "",
-      "Cold Rain Wanes in the Night": "",
-      "Starlight, Shine Bright!": "",
-      "Graceful Gale": "",
-      "Outlier of Prodigies": ""
+      "Mellow Waveride": "게으른 파도",
+      "Unswerving Bullet": "곧게 발사된 총알",
+      "Untainted Jade": "옥호빙처럼 푸른",
+      "No Match Found": "신원 조회 불가",
+      "Ember-Crowned Overlord": "광염의 월계관",
+      "Born to Burn": "타고난 불꽃",
+      "Moonlit Serenity": "달빛 아래 휴식",
+      "Champion of Embers": "잿불의 챔피언",
+      "Honed Blade of Reflection": "세상을 벼리는 시린 검",
+      "Per Aspera": "역경을 넘어 별을 향해",
+      "Thousand Melodies": "수천 개의 선율",
+      "Exclusive Rescreening": "독점 재개봉",
+      "Web of Light and Shadow": "얽혀있는 빛과 그림자",
+      "Electric Reflection": "찰나의 그림자",
+      "Out of Sight": "눈에 닿지 않는",
+      "Sights of Asphodel": "어둠 속에서 핀 꽃",
+      "Soar Into the Gentle Night": "밤 속으로 날아든 새",
+      "As Yesterday Dies": "어제는 과거에 묻어두고",
+      "Lonely Wayfarer Beyond": "홀로 걷는 아득한 세상",
+      "Fu-rocious Feline": "복 나와라, 어흥!",
+      "Whispered Tales": "기이하고 기괴한 기담",
+      "Sworn to Noble Courage": "고결한 백리향의 맹세",
+      "Tearforged Blossoms": "눈물로 주조한 꽃",
+      "Wrathborn Duo": "양 기슭의 업화",
+      "Wandering Night Lantern": "비단결 밤을 노니는 등불",
+      "Alone in a Shared Dream": "고독한 여정, 함께하는 꿈",
+      "Voice of the Once-Spoken": "적막을 울리는 과거의 소리",
+      "Through Night's Inferno": "밤을 건너 타오르는 다음",
+      "Light Upon Fingertips": "손끝에 내려앉은 빛",
+      "Priceless Heart": "값을 매길 수 없는 마음",
+      "Whimsy in Triple Meter": "3/4박자의 망상",
+      "Neon Angel": "네온색 천사",
+      "Axiom of Captivation": "시선 고정 공식",
+      "Evolution of Gluttony": "식탐 진화론",
+      "Cold Rain Wanes in the Night": "찬비가 그치는 밤",
+      "Starlight, Shine Bright!": "스타라이트, 여기서 빛나리",
+      "Graceful Gale": "차갑고 우아한 바람처럼",
+      "Outlier of Prodigies": "천재 부등식"
     },
     "discs": {
-      "Puffer Electro": "",
-      "Woodpecker Electro": "",
-      "Chaotic Metal": "",
-      "Shockstar Disco": "",
-      "Swing Jazz": "",
-      "Fanged Metal": "",
-      "Freedom Blues": "",
-      "Proto Punk": "",
-      "Chaos Jazz": "",
-      "Branch & Blade Song": "",
-      "Shadow Harmony": "",
-      "Astral Voice": "",
-      "Phaethon's Melody": "",
-      "Hormone Punk": "",
-      "Yunkui Tales": "",
-      "King of the Summit": "",
-      "Dawn's Bloom": "",
-      "Moonlight Lullaby": "",
-      "White Water Ballad": "",
-      "Shining Aria": "",
-      "Notes From the Chained": "",
-      "Wuthering Salon": ""
+      "Puffer Electro": "복어 일렉트로",
+      "Woodpecker Electro": "딱따구리 일렉트로",
+      "Chaotic Metal": "카오스 메탈",
+      "Shockstar Disco": "쇼크스타 디스코",
+      "Swing Jazz": "스윙 재즈",
+      "Fanged Metal": "송곳니 메탈",
+      "Freedom Blues": "자유의 블루스",
+      "Proto Punk": "원시 펑크",
+      "Chaos Jazz": "카오스 재즈",
+      "Branch & Blade Song": "나뭇가지 검의 노래",
+      "Shadow Harmony": "그림자처럼 함께",
+      "Astral Voice": "고요 속의 별",
+      "Phaethon's Melody": "파에톤의 노래",
+      "Hormone Punk": "호르몬 펑크",
+      "Yunkui Tales": "운규 이야기",
+      "King of the Summit": "산림의 왕",
+      "Dawn's Bloom": "여명의 꽃",
+      "Moonlight Lullaby": "달빛 기사의 칭송",
+      "White Water Ballad": "물빛 노랫소리",
+      "Shining Aria": "빛의 아리아",
+      "Notes From the Chained": "수감자 수기",
+      "Wuthering Salon": "울부짖는 살롱"
     }
   },
   "agents": {
     "ellen-joe": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "엘렌 조",
+      "role": "강공",
+      "element": "얼음",
+      "faction": "빅토리아 하우스키핑",
       "reviewStatus": "",
       "banners": {
-        "Mellow Waveride": ""
+        "Mellow Waveride": "게으른 파도"
       },
       "build": {
         "discs": {
-          "Puffer Electro 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Puffer Electro 4-PC": "복어 일렉트로(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치피 / 5번 얼피증 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "zhu-yuan": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "주연",
+      "role": "강공",
+      "element": "에테르",
+      "faction": "형사특수팀",
       "reviewStatus": "",
       "banners": {
-        "Unswerving Bullet": ""
+        "Unswerving Bullet": "곧게 발사된 총알"
       },
       "build": {
         "discs": {
-          "Chaotic Metal 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Chaotic Metal 4-PC": "카오스 메탈(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 에피증 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "qingyi": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "청의",
+      "role": "격파",
+      "element": "전기",
+      "faction": "형사특수팀",
       "reviewStatus": "",
       "banners": {
-        "Untainted Jade": ""
+        "Untainted Jade": "옥호빙처럼 푸른"
       },
       "build": {
         "discs": {
-          "Shockstar Disco 4-PC": "",
-          "Swing Jazz 2-PC": ""
+          "Shockstar Disco 4-PC": "쇼크스타 디스코(4)",
+          "Swing Jazz 2-PC": "스윙 재즈(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 또는 공퍼 / 5번 전피증 또는 관통력 / 6번 충격력",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "jane-doe": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "제인 도",
+      "role": "이상",
+      "element": "물리",
+      "faction": "형사특수팀",
       "reviewStatus": "",
       "banners": {
-        "No Match Found": ""
+        "No Match Found": "신원 조회 불가"
       },
       "build": {
         "discs": {
-          "Fanged Metal 4-PC": "",
-          "Freedom Blues 2-PC": ""
+          "Fanged Metal 4-PC": "송곳니 메탈(4)",
+          "Freedom Blues 2-PC": "자유의 블루스(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 물피증 또는 공퍼 또는 관통력 / 6번 이상 장악력 또는 공퍼",
+        "subStats": "이상마, 공퍼, 관통 수치"
       }
     },
     "caesar-king": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "카이사르",
+      "role": "방어",
+      "element": "물리",
+      "faction": "칼리돈의 자손",
       "reviewStatus": "",
       "banners": {
-        "Ember-Crowned Overlord": ""
+        "Ember-Crowned Overlord": "광염의 월계관"
       },
       "build": {
         "discs": {
-          "Proto Punk 4-PC": "",
-          "Shockstar Disco 2-PC": ""
+          "Proto Punk 4-PC": "원시 펑크(4)",
+          "Shockstar Disco 2-PC": "쇼크스타 디스코(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 / 5번 물피증 또는 관통력 / 6번 충격력",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "burnice-white": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "버니스",
+      "role": "이상",
+      "element": "불",
+      "faction": "칼리돈의 자손",
       "reviewStatus": "",
       "banners": {
-        "Born to Burn": ""
+        "Born to Burn": "타고난 불꽃"
       },
       "build": {
         "discs": {
-          "Chaos Jazz 4-PC": "",
-          "Freedom Blues 2-PC": ""
+          "Chaos Jazz 4-PC": "카오스 재즈(4)",
+          "Freedom Blues 2-PC": "자유의 블루스(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 불피증 또는 관통력 / 6번 이상 장악력 또는 공퍼",
+        "subStats": "이상마, 공퍼, 관통 수치"
       }
     },
     "tsukishiro-yanagi": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "야나기",
+      "role": "이상",
+      "element": "전기",
+      "faction": "대공동 6과",
       "reviewStatus": "",
       "banners": {
-        "Moonlit Serenity": ""
+        "Moonlit Serenity": "달빛 아래 휴식"
       },
       "build": {
         "discs": {
-          "Chaos Jazz 4-PC": "",
-          "Freedom Blues 2-PC": ""
+          "Chaos Jazz 4-PC": "카오스 재즈(4)",
+          "Freedom Blues 2-PC": "자유의 블루스(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 전피증 또는 관통력 또는 공퍼 / 6번 이상 장악력 또는 공퍼",
+        "subStats": "이상마, 공퍼, 관통 수치"
       }
     },
     "lighter": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "라이터",
+      "role": "격파",
+      "element": "불",
+      "faction": "칼리돈의 자손",
       "reviewStatus": "",
       "banners": {
-        "Champion of Embers": ""
+        "Champion of Embers": "잿불의 챔피언"
       },
       "build": {
         "discs": {
-          "Shockstar Disco 4-PC": "",
-          "Swing Jazz 2-PC": ""
+          "Shockstar Disco 4-PC": "쇼크스타 디스코(4)",
+          "Swing Jazz 2-PC": "스윙 재즈(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 공퍼 / 5번 불피증 또는 관통력 /6번 충격력",
+        "subStats": "치확, 치피, 공퍼"
       }
     },
     "hoshimi-miyabi": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "미야비",
+      "role": "이상",
+      "element": "서리",
+      "faction": "대공동 6과",
       "reviewStatus": "",
       "banners": {
-        "Honed Blade of Reflection": ""
+        "Honed Blade of Reflection": "세상을 벼리는 시린 검"
       },
       "build": {
         "discs": {
-          "Branch & Blade Song 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Branch & Blade Song 4-PC": "나뭇가지 검의 노래(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 얼피증 또는 관통력 또는 공퍼  / 6번 이상 장악력 또는 공퍼",
+        "subStats": "치확, 치피, 공퍼, 이상마, 관통 수치"
       }
     },
     "asaba-harumasa": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "하루마사",
+      "role": "강공",
+      "element": "전기",
+      "faction": "대공동 6과",
       "reviewStatus": "",
       "banners": {
-        "Per Aspera": ""
+        "Per Aspera": "역경을 넘어 별을 향해"
       },
       "build": {
         "discs": {
-          "Shadow Harmony 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Shadow Harmony 4-PC": "그림자처럼 함께(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 전피증 또는 공퍼 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "astra-yao": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "아스트라",
+      "role": "지원",
+      "element": "에테르",
+      "faction": "스타즈 오브 리라",
       "reviewStatus": "",
       "banners": {
-        "Thousand Melodies": "",
-        "Exclusive Rescreening": ""
+        "Thousand Melodies": "수천개의 선율",
+        "Exclusive Rescreening": "독점 재개봉"
       },
       "build": {
         "discs": {
-          "Astral Voice 4-PC": "",
-          "Swing Jazz 2-PC": ""
+          "Astral Voice 4-PC": "고요 속의 별(4)",
+          "Swing Jazz 2-PC": "스윙 재즈(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 공퍼 / 5번 공퍼 / 6번 에충 또는 공퍼",
+        "subStats": "공퍼, 깡공"
       }
     },
     "evelyn-chevalier": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "이블린",
+      "role": "강공",
+      "element": "불",
+      "faction": "스타즈 오브 리라",
       "reviewStatus": "",
       "banners": {
-        "Web of Light and Shadow": ""
+        "Web of Light and Shadow": "얽혀있는 빛과 그림자"
       },
       "build": {
         "discs": {
-          "Woodpecker Electro 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Woodpecker Electro 4-PC": "딱따구리 일렉트로(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 불피증 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "soldier-0-anby": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "엔비 0호",
+      "role": "강공",
+      "element": "전기",
+      "faction": "실버 소대",
       "reviewStatus": "",
       "banners": {
-        "Electric Reflection": "",
-        "Exclusive Rescreening": ""
+        "Electric Reflection": "찰나의 그림자",
+        "Exclusive Rescreening": "독점 재개봉"
       },
       "build": {
         "discs": {
-          "Shadow Harmony 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Shadow Harmony 4-PC": "그림자처럼 함께(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 전피증 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "trigger": {
