@@ -330,99 +330,99 @@
       }
     },
     "trigger": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "트리거",
+      "role": "격파",
+      "element": "전기",
+      "faction": "오블로스 소대",
       "reviewStatus": "",
       "banners": {
-        "Out of Sight": "",
-        "Sights of Asphodel": ""
+        "Out of Sight": "눈에 닿지 않는",
+        "Sights of Asphodel": "어둠 속에서 핀 꽃"
       },
       "build": {
         "discs": {
-          "Shadow Harmony 4-PC": "",
-          "Shockstar Disco 2-PC": ""
+          "Shadow Harmony 4-PC": "그림자처럼 함게(4)",
+          "Shockstar Disco 2-PC": "쇼크스타 디스코(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 / 5번 전피증 또는 관통력 / 6번 충격력",
+        "subStats": "치확, 공퍼, 관통 수치"
       }
     },
     "vivian": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "비비안",
+      "role": "이상",
+      "element": "에테르",
+      "faction": "모킹버드",
       "reviewStatus": "",
       "banners": {
-        "Soar Into the Gentle Night": ""
+        "Soar Into the Gentle Night": "밤 속으로 날아든 새"
       },
       "build": {
         "discs": {
-          "Phaethon's Melody 4-PC": "",
-          "Freedom Blues 2-PC": ""
+          "Phaethon's Melody 4-PC": "파에톤의 노래(4)",
+          "Freedom Blues 2-PC": "자유의 블루스(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 에피증 또는 공퍼 / 6번 이상 장악력 또는 공퍼",
+        "subStats": "이상마, 공퍼, 관통 수치"
       }
     },
     "hugo-vlad": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "휴고",
+      "role": "강공",
+      "element": "얼음",
+      "faction": "모킹버드",
       "reviewStatus": "",
       "banners": {
-        "As Yesterday Dies": ""
+        "As Yesterday Dies": "어제는 과거에 묻어두고"
       },
       "build": {
         "discs": {
-          "Hormone Punk 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "Hormone Punk 4-PC": "호르몬 펑크(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 얼피증 또는 공퍼 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "yixuan": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "의현",
+      "role": "명파",
+      "element": "현묵",
+      "faction": "운규산",
       "reviewStatus": "",
       "banners": {
-        "Lonely Wayfarer Beyond": ""
+        "Lonely Wayfarer Beyond": "홀로 걷는 아득한 세상"
       },
       "build": {
         "discs": {
-          "Yunkui Tales 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Yunkui Tales 4-PC": "운규 이야기(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 에피증 또는 체퍼 / 6번 체퍼",
+        "subStats": "치확, 치피, 체퍼, 깡체, 관통 수치"
       }
     },
     "ju-fufu": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "귤복복",
+      "role": "격파",
+      "element": "불",
+      "faction": "운규산",
       "reviewStatus": "",
       "banners": {
-        "Fu-rocious Feline": ""
+        "Fu-rocious Feline": "복 나와라, 어흥!"
       },
       "build": {
         "discs": {
-          "King of the Summit 4-PC": "",
-          "Shockstar Disco 2-PC": ""
+          "King of the Summit 4-PC": "산림의 왕(4)",
+          "Shockstar Disco 2-PC": "쇼크스타 디스코(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 / 5번 불피증 또는 공퍼 / 6번 충격력 또는 공퍼",
+        "subStats": "치확, 공퍼"
       }
     },
     "ukinami-yuzuha": {
-      "name": "",
-      "role": "",
+      "name": "유즈하",
+      "role": "지원",
       "element": "",
       "faction": "",
       "reviewStatus": "",
