@@ -213,7 +213,7 @@ const translations = {
         Anomaly: "이상",
         Support: "지원",
         Defense: "방어",
-        Rupture: "파열",
+        Rupture: "명파",
       },
       elements: {
         Ice: "얼음",
@@ -222,6 +222,7 @@ const translations = {
         Physical: "물리",
         Fire: "불",
         Frost: "서리",
+        "Honed Edge": "서슬",
         Wind: "바람",
       },
       reviewStatus: {
