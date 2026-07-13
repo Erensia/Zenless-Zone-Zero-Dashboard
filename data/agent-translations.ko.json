@@ -423,134 +423,134 @@
     "ukinami-yuzuha": {
       "name": "유즈하",
       "role": "지원",
-      "element": "",
-      "faction": "",
+      "element": "물리",
+      "faction": "괴담방",
       "reviewStatus": "",
       "banners": {
-        "Whispered Tales": ""
+        "Whispered Tales": "기이하고 기괴한 기담"
       },
       "build": {
         "discs": {
-          "Astral Voice 4-PC": "",
-          "Phaethon's Melody 2-PC": ""
+          "Astral Voice 4-PC": "고요 속의 별(4)",
+          "Phaethon's Melody 2-PC": "파에톤의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 공퍼 / 5번 공퍼 / 6번 이상 장악력",
+        "subStats": "이상 장악력, 공퍼, 이상마"
       }
     },
     "alice-thymefield": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "엘리스",
+      "role": "이상",
+      "element": "물리",
+      "faction": "괴담방",
       "reviewStatus": "",
       "banners": {
-        "Sworn to Noble Courage": "",
-        "Exclusive Rescreening": ""
+        "Sworn to Noble Courage": "고결한 백리향의 맹세",
+        "Exclusive Rescreening": "독점 재개봉"
       },
       "build": {
         "discs": {
-          "Fanged Metal 4-PC": "",
-          "Phaethon's Melody 2-PC": ""
+          "Fanged Metal 4-PC": "송곳니 메탈(4)",
+          "Phaethon's Melody 2-PC": "파에톤의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 물피증 / 6번 이상 장악력",
+        "subStats": "이상마, 공퍼, 관통 수치, 깡공"
       }
     },
     "seed": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "시드",
+      "role": "강공",
+      "element": "전기",
+      "faction": "오블로스 소대",
       "reviewStatus": "",
       "banners": {
-        "Tearforged Blossoms": ""
+        "Tearforged Blossoms": "눈물로 주조한 꽃"
       },
       "build": {
         "discs": {
-          "Dawn's Bloom 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Dawn's Bloom 4-PC": "여명의 꽃(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 진피증 또는 공퍼 또는 관통률 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치, 깡공"
       }
     },
     "orphie-and-magus": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "오피",
+      "role": "강공",
+      "element": "불",
+      "faction": "오블로스 소대",
       "reviewStatus": "",
       "banners": {
-        "Wrathborn Duo": ""
+        "Wrathborn Duo": "양 기슭의 업화"
       },
       "build": {
         "discs": {
-          "Shadow Harmony 4-PC": "",
-          "Moonlight Lullaby 2-PC": ""
+          "Shadow Harmony 4-PC": "그림자처럼 함께(4)",
+          "Moonlight Lullaby 2-PC": "달빛 기사의 칭송(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 불피증 / 6번 에너지 자동 회복",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "lucia": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "루시아",
+      "role": "지원",
+      "element": "에테르",
+      "faction": "괴담방",
       "reviewStatus": "",
       "banners": {
-        "Wandering Night Lantern": ""
+        "Wandering Night Lantern": "비단결 밤을 노니는 등불"
       },
       "build": {
         "discs": {
-          "Moonlight Lullaby 4-PC": "",
-          "Swing Jazz 2-PC": ""
+          "Moonlight Lullaby 4-PC": "달빛 기사의 칭송(4)",
+          "Yunkui Tales 2-PC": "운규 이야기(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 체퍼 / 5번 체퍼 / 6번 체퍼 또는 에너지 자동 회복",
+        "subStats": "체퍼, 깡체"
       }
     },
     "yidhari": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "이드하리",
+      "role": "명파",
+      "element": "얼음",
+      "faction": "괴담방",
       "reviewStatus": "",
       "banners": {
-        "Alone in a Shared Dream": ""
+        "Alone in a Shared Dream": "고독한 여정, 함께하는 꿈"
       },
       "build": {
         "discs": {
-          "Yunkui Tales 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Yunkui Tales 4-PC": "운규 이야기(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 얼피증 또는 체퍼 / 6번 체퍼",
+        "subStats": "치확, 치피, 체퍼, 깡체"
       }
     },
     "dialyn": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "다이아린",
+      "role": "격파",
+      "element": "물리",
+      "faction": "크람푸스의 검은 가지",
       "reviewStatus": "",
       "banners": {
-        "Voice of the Once-Spoken": ""
+        "Voice of the Once-Spoken": "적막을 울리는 과거의 소리"
       },
       "build": {
         "discs": {
-          "King of the Summit 4-PC": "",
-          "Shockstar Disco 2-PC": ""
+          "King of the Summit 4-PC": "산림의 왕(4)",
+          "Moonlight Lullaby 2-PC": "달빛 기사의 칭송(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 / 5번 물피증 또는 공퍼 / 6번 충격력",
+        "subStats": "치확, 치피, 공퍼"
       }
     },
     "banyue": {
-      "name": "",
-      "role": "",
-      "element": "",
+      "name": "반악",
+      "role": "명파",
+      "element": "불",
       "faction": "",
       "reviewStatus": "",
       "banners": {
