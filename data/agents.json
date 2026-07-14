@@ -1,8 +1,11 @@
 {
   "meta": {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "updatedAt": "2026-07-14",
-    "currentDate": "2026-07-14",
+    "rerunThresholds": {
+      "watch": 140,
+      "high": 220
+    },
     "reviewStatus": "draft",
     "notes": "Community-build draft for user verification. Banner history is normalized from Icy Veins current-banner history; build recommendations use Prydwen/Game8-style community guide conventions and should be checked in-game before treating as canonical.",
     "sources": [

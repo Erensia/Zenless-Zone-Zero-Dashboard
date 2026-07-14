@@ -42,7 +42,8 @@ a {
 }
 
 button,
-input {
+input,
+select {
   font: inherit;
 }
 
@@ -306,6 +307,7 @@ h2 {
 
 .controls {
   display: flex;
+  flex-wrap: wrap;
   align-items: end;
   gap: 10px;
 }
@@ -379,6 +381,11 @@ h2 {
   border: 1px solid var(--line);
   background: linear-gradient(145deg, rgba(236, 240, 229, 0.11), rgba(236, 240, 229, 0.045));
   overflow: hidden;
+}
+
+.agent-card.is-watched {
+  border-color: rgba(123, 214, 124, 0.62);
+  box-shadow: inset 0 0 0 1px rgba(123, 214, 124, 0.12);
 }
 
 .agent-card header {
@@ -463,6 +470,12 @@ h2 {
   border-top: 1px solid var(--line);
 }
 
+.card-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+}
+
 .gap-days {
   color: var(--muted);
   font-size: 0.86rem;
@@ -472,7 +485,8 @@ h2 {
   color: var(--text);
 }
 
-.watch-button {
+.watch-button,
+.details-button {
   min-height: 34px;
   border: 1px solid var(--line);
   background: transparent;
@@ -481,9 +495,24 @@ h2 {
   cursor: pointer;
 }
 
+.details-button:hover,
+.watch-button:hover {
+  border-color: var(--cyan);
+}
+
 .watch-button.is-saved {
   border-color: rgba(123, 214, 124, 0.6);
   color: var(--green);
+}
+
+.tag-current {
+  border-color: rgba(69, 215, 232, 0.62);
+  color: var(--cyan);
+}
+
+.tag-upcoming {
+  border-color: rgba(240, 211, 65, 0.62);
+  color: var(--yellow);
 }
 
 .split-layout {
@@ -514,6 +543,11 @@ h2 {
   background: rgba(8, 11, 13, 0.38);
 }
 
+.timeline-item.is-watched {
+  border-color: rgba(123, 214, 124, 0.6);
+  background: rgba(123, 214, 124, 0.075);
+}
+
 .timeline-date {
   color: var(--muted);
   font-size: 0.88rem;
@@ -526,6 +560,13 @@ h2 {
 .timeline-title strong,
 .timeline-title span {
   display: block;
+}
+
+.timeline-title .timeline-watch {
+  display: inline;
+  margin-left: 7px;
+  color: var(--green);
+  font-size: 0.72rem;
 }
 
 .timeline-title span {
@@ -550,6 +591,250 @@ h2 {
   display: grid;
   gap: 10px;
   margin-top: 24px;
+}
+
+.planner-progress {
+  color: var(--yellow);
+  font-size: 1.15rem;
+}
+
+.planner-help {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.todo-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: rgba(8, 11, 13, 0.38);
+}
+
+.todo-form label {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.todo-form input,
+.todo-form select {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #101518;
+  color: var(--text);
+  padding: 7px 9px;
+  outline: none;
+}
+
+.todo-form input:focus,
+.todo-form select:focus {
+  border-color: var(--cyan);
+}
+
+.todo-add {
+  min-height: 40px;
+  border: 0;
+  background: var(--yellow);
+  color: #111416;
+  cursor: pointer;
+  font-weight: 850;
+}
+
+.todo-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: rgba(8, 11, 13, 0.38);
+}
+
+.todo-item.is-complete {
+  opacity: 0.58;
+}
+
+.todo-item.is-complete strong {
+  text-decoration: line-through;
+}
+
+.todo-check {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 10px;
+  cursor: pointer;
+}
+
+.todo-check input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--yellow);
+}
+
+.todo-check strong,
+.todo-check small {
+  display: block;
+}
+
+.todo-check strong {
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.todo-check small {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.todo-delete {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.72rem;
+}
+
+.todo-delete:hover {
+  color: var(--red);
+}
+
+.empty-state.compact {
+  padding: 16px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.build-dialog {
+  width: min(900px, calc(100% - 28px));
+  max-height: min(820px, calc(100vh - 36px));
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: #0d1215;
+  color: var(--text);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.build-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(5px);
+}
+
+.dialog-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dialog-heading h2 {
+  margin-top: 5px;
+}
+
+.dialog-close {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.4rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.detail-block,
+.banner-history,
+.detail-source {
+  border: 1px solid var(--line);
+  background: rgba(236, 240, 229, 0.045);
+  padding: 14px;
+}
+
+.detail-block h3,
+.banner-history h3,
+.detail-source h3 {
+  margin: 0 0 8px;
+  color: var(--yellow);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+}
+
+.detail-block p,
+.banner-history p,
+.detail-source p {
+  margin: 0;
+  color: #dce3db;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.banner-history,
+.detail-source {
+  margin-top: 10px;
+}
+
+.banner-history ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.banner-history li {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+}
+
+.banner-history li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.banner-history li span {
+  color: var(--muted);
+  text-align: right;
+}
+
+.detail-source a {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .check-item {
@@ -593,6 +878,10 @@ h2 {
   .overview,
   .agent-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr;
   }
 
   .toolbar,
@@ -664,6 +953,28 @@ h2 {
   .timeline-item {
     grid-template-columns: 1fr;
     align-items: start;
+  }
+
+  .agent-footer,
+  .banner-history li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .card-actions {
+    width: 100%;
+  }
+
+  .card-actions button {
+    flex: 1;
+  }
+
+  .banner-history li span {
+    text-align: left;
+  }
+
+  .build-dialog {
+    padding: 16px;
   }
 
   .risk {

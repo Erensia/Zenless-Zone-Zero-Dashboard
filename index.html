@@ -69,8 +69,8 @@
           </article>
           <article>
             <span class="metric-label" data-i18n="overview.mostUsedSlot">Most used slot</span>
-            <strong>CRIT / ATK</strong>
-            <p data-i18n="overview.commonBaseline">Common offensive baseline across the draft build table.</p>
+            <strong id="most-used-slot">-</strong>
+            <p id="most-used-slot-note" data-i18n="overview.commonBaseline">Common offensive baseline across the draft build table.</p>
           </article>
           <article>
             <span class="metric-label" data-i18n="overview.priorityFarm">Priority farm</span>
@@ -103,6 +103,10 @@
               <button type="button" data-role="Defense">Defense</button>
               <button type="button" data-role="Rupture">Rupture</button>
             </div>
+            <div class="segmented" role="group" aria-label="Watch filter" data-i18n-aria-label="aria.watchFilter">
+              <button class="is-active" type="button" data-view="all" data-i18n="filters.allAgents">All agents</button>
+              <button type="button" data-view="watched" data-i18n="filters.watchedOnly">Watched</button>
+            </div>
           </div>
         </section>
 
@@ -119,31 +123,46 @@
 
           <aside class="planner" id="planner" aria-label="Build planner" data-i18n-aria-label="aria.buildPlanner">
             <div class="section-heading">
-              <p class="section-kicker" data-i18n="planner.kicker">Planner</p>
-              <h2 data-i18n="planner.title">Review checklist</h2>
+              <div>
+                <p class="section-kicker" data-i18n="planner.kicker">Planner</p>
+                <h2 data-i18n="planner.title">Personal build Todo</h2>
+              </div>
+              <strong class="planner-progress" id="planner-progress">0 / 0</strong>
             </div>
-            <div class="planner-stack">
-              <label class="check-item">
-                <input type="checkbox" checked />
-                <span data-i18n="planner.checkBannerDates">Confirm banner date ranges against in-game notices or official posts.</span>
+            <p class="planner-help" data-i18n="planner.help">Watching an agent creates a starter build checklist. Add your own tasks below.</p>
+            <form class="todo-form" id="todo-form">
+              <label>
+                <span data-i18n="planner.agentLabel">Agent</span>
+                <select id="todo-agent" required></select>
               </label>
-              <label class="check-item">
-                <input type="checkbox" />
-                <span data-i18n="planner.checkDriveDiscs">Verify each Drive Disc 4-piece and 2-piece recommendation.</span>
+              <label>
+                <span data-i18n="planner.taskLabel">Task</span>
+                <input id="todo-title" type="text" maxlength="100" required data-i18n-placeholder="planner.taskPlaceholder" placeholder="Add a personal task" />
               </label>
-              <label class="check-item">
-                <input type="checkbox" />
-                <span data-i18n="planner.checkMainStats">Check main-stat options for Disk 4, Disk 5, and Disk 6.</span>
+              <label>
+                <span data-i18n="planner.dueLabel">Due</span>
+                <input id="todo-due" type="date" />
               </label>
-              <label class="check-item">
-                <input type="checkbox" />
-                <span data-i18n="planner.markVerified">Mark reviewed agents as verified in data/agents.json.</span>
-              </label>
-            </div>
+              <button class="todo-add" type="submit" data-i18n="planner.addTask">Add task</button>
+            </form>
+            <div class="planner-stack" id="todo-list"></div>
           </aside>
         </section>
       </main>
     </div>
+
+    <dialog class="build-dialog" id="build-dialog" aria-labelledby="build-dialog-title">
+      <div class="dialog-heading">
+        <div>
+          <p class="section-kicker" data-i18n="details.kicker">Build details</p>
+          <h2 id="build-dialog-title">-</h2>
+        </div>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close" data-i18n-aria-label="details.close">×</button>
+      </div>
+      <div id="build-dialog-content"></div>
+    </dialog>
+
+    <p class="sr-only" id="app-status" aria-live="polite"></p>
 
     <script src="app.js"></script>
   </body>
