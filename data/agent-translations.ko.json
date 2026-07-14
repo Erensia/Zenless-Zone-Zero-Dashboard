@@ -554,195 +554,195 @@
       "faction": "",
       "reviewStatus": "",
       "banners": {
-        "Through Night's Inferno": ""
+        "Through Night's Inferno": "밤을 건너 타오르는 다음"
       },
       "build": {
         "discs": {
-          "Yunkui Tales 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Yunkui Tales 4-PC": "운규 이야기(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 불피증 또는 체퍼 / 6번 체퍼",
+        "subStats": "치확, 치피, 체퍼"
       }
     },
     "ye-shunguang": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "엽빛나",
+      "role": "강공",
+      "element": "서슬",
+      "faction": "운규산",
       "reviewStatus": "",
       "banners": {
-        "Light Upon Fingertips": ""
+        "Light Upon Fingertips": "손끝에 내려앉은 빛"
       },
       "build": {
         "discs": {
-          "White Water Ballad 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "White Water Ballad 4-PC": "물빛 노랫소리(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 물피증 또는 공퍼 또는 관통력 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "zhao": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "자오",
+      "role": "방어",
+      "element": "얼음",
+      "faction": "크람푸스의 검은 가지",
       "reviewStatus": "",
       "banners": {
-        "Priceless Heart": ""
+        "Priceless Heart": "값을 매길 수 없는 마음"
       },
       "build": {
         "discs": {
-          "Astral Voice 4-PC": "",
-          "Yunkui Tales 2-PC": ""
+          "Astral Voice 4-PC": "고요 속의 별(4)",
+          "Yunkui Tales 2-PC": "운규 이야기(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 체퍼 / 5번 체퍼 / 6번 체퍼 또는 에너지 자동 회복",
+        "subStats": "체퍼, 깡체"
       }
     },
     "sunna": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "수나",
+      "role": "지원",
+      "element": "물리",
+      "faction": "AOD",
       "reviewStatus": "",
       "banners": {
-        "Whimsy in Triple Meter": ""
+        "Whimsy in Triple Meter": "3/4박자의 망상"
       },
       "build": {
         "discs": {
-          "Moonlight Lullaby 4-PC": "",
-          "Swing Jazz 2-PC": ""
+          "Moonlight Lullaby 4-PC": "달빛 기사의 칭송(4)",
+          "Swing Jazz 2-PC": "스윙 재즈(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 공퍼 / 5번 공퍼 / 6번 에너지 자동 회복",
+        "subStats": "공퍼, 깡공"
       }
     },
     "aria": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "아리아",
+      "role": "이상",
+      "element": "에테르",
+      "faction": "AOD",
       "reviewStatus": "",
       "banners": {
-        "Neon Angel": ""
+        "Neon Angel": "네온색 천사"
       },
       "build": {
         "discs": {
-          "Shining Aria 4-PC": "",
-          "Phaethon's Melody 2-PC": ""
+          "Shining Aria 4-PC": "빛의 아리아(4)",
+          "Phaethon's Melody 2-PC": "파에톤의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 에피증 또는 공퍼 / 6번 이상 장악력",
+        "subStats": "이상마, 공퍼, 관통 수치, 깡공"
       }
     },
     "nangong-yu": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "남궁우",
+      "role": "격파",
+      "element": "에테르",
+      "faction": "AOD",
       "reviewStatus": "",
       "banners": {
-        "Axiom of Captivation": ""
+        "Axiom of Captivation": "시선 고정 공식"
       },
       "build": {
         "discs": {
-          "Phaethon's Melody 4-PC": "",
-          "Freedom Blues 2-PC": ""
+          "Phaethon's Melody 4-PC": "파에톤의 노래(4)",
+          "Freedom Blues 2-PC": "자유의 블루스(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 에피증 / 6번 이상 장악력",
+        "subStats": "이상마, 공퍼, 깡공"
       }
     },
     "cissia": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "시시아",
+      "role": "강공",
+      "element": "전기",
+      "faction": "도시 관리부",
       "reviewStatus": "",
       "banners": {
-        "Evolution of Gluttony": ""
+        "Evolution of Gluttony": "식탐 진화론"
       },
       "build": {
         "discs": {
-          "Dawn's Bloom 4-PC": "",
-          "Moonlight Lullaby 2-PC": ""
+          "Dawn's Bloom 4-PC": "여명의 꽃(4)",
+          "Moonlight Lullaby 2-PC": "달빛 기사의 칭송(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 전피증 또는 관통력 또는 공퍼 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치"
       }
     },
     "promeia": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "프로미아",
+      "role": "이상",
+      "element": "얼음",
+      "faction": "크람푸스의 검은 가지",
       "reviewStatus": "",
       "banners": {
-        "Cold Rain Wanes in the Night": ""
+        "Cold Rain Wanes in the Night": "찬비가 그치는 밤"
       },
       "build": {
         "discs": {
-          "Notes From the Chained 4-PC": "",
-          "Phaethon's Melody 2-PC": ""
+          "Notes From the Chained 4-PC": "수감자 수기(4)",
+          "Phaethon's Melody 2-PC": "파에톤의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 얼피증 또는 공격력 또는 관통력 / 6번 이상 장악력",
+        "subStats": "이상마, 공퍼"
       }
     },
     "billy-starlight": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "스타라이트 빌리",
+      "role": "명파",
+      "element": "물리",
+      "faction": "교활한 토끼굴",
       "reviewStatus": "",
       "banners": {
-        "Starlight, Shine Bright!": ""
+        "Starlight, Shine Bright!": "스타라이트, 여기서 빛나리"
       },
       "build": {
         "discs": {
-          "Yunkui Tales 4-PC": "",
-          "Branch & Blade Song 2-PC": ""
+          "Yunkui Tales 4-PC": "운규 이야기(4)",
+          "Branch & Blade Song 2-PC": "나뭇가지 검의 노래(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 또는 치피 / 5번 물피증 또는 체퍼 / 6번 체퍼",
+        "subStats": "치확, 치피, 체퍼"
       }
     },
     "velina": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "벨리나",
+      "role": "이상",
+      "element": "바람",
+      "faction": "로스캘리퍼 외무전략국",
       "reviewStatus": "",
       "banners": {
-        "Graceful Gale": ""
+        "Graceful Gale": "차갑고 우아한 바람처럼"
       },
       "build": {
         "discs": {
-          "Wuthering Salon 4-PC": "",
-          "Moonlight Lullaby 2-PC": ""
+          "Wuthering Salon 4-PC": "울부짖는 살롱(4)",
+          "Moonlight Lullaby 2-PC": "달빛 기사의 칭송(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 이상마 / 5번 바피증 / 6번 에너지 자동 회복",
+        "subStats": "이상마, 공퍼, 관통 수치"
       }
     },
     "norma": {
-      "name": "",
-      "role": "",
-      "element": "",
-      "faction": "",
+      "name": "노르마",
+      "role": "격파",
+      "element": "불",
+      "faction": "로스캘리퍼 외무전략국",
       "reviewStatus": "",
       "banners": {
-        "Outlier of Prodigies": ""
+        "Outlier of Prodigies": "천재 부등식"
       },
       "build": {
         "discs": {
-          "King of the Summit 4-PC": "",
-          "Woodpecker Electro 2-PC": ""
+          "King of the Summit 4-PC": "산림의 왕(4)",
+          "Woodpecker Electro 2-PC": "딱따구리 일렉트로(2)"
         },
-        "mainStats": "",
-        "subStats": ""
+        "mainStats": "4번 치확 / 5번 불피증 또는 공퍼 / 6번 충격력",
+        "subStats": "치확, 공퍼, 치피"
       }
     }
   }
