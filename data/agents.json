@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-07-09",
-    "currentDate": "2026-07-09",
+    "updatedAt": "2026-07-14",
+    "currentDate": "2026-07-14",
     "reviewStatus": "draft",
     "notes": "Community-build draft for user verification. Banner history is normalized from Icy Veins current-banner history; build recommendations use Prydwen/Game8-style community guide conventions and should be checked in-game before treating as canonical.",
     "sources": [
@@ -702,6 +702,27 @@
         "discs": ["King of the Summit 4-PC", "Woodpecker Electro 2-PC"],
         "mainStats": "Disk 4 CRIT Rate / Disk 5 Fire DMG or PEN Ratio or ATK% / Disk 6 Impact or Energy Regen",
         "subStats": "Impact, CRIT Rate, ATK%"
+      }
+    },
+    {
+      "id": "pyrois",
+      "name": "Pyrois",
+      "rank": "S",
+      "role": "Attack",
+      "element": "Ether",
+      "faction": "Phaethon",
+      "reviewStatus": "verified",
+      "sourceUrl": "https://www.prydwen.gg/zenless/characters/pyrois",
+      "acquisition": {
+        "type": "story",
+        "version": "3.0",
+        "availability": "permanent"
+      },
+      "banners": [],
+      "build": {
+        "discs": ["The Sky Ablaze 4-PC", "Puffer Electro 2-PC"],
+        "mainStats": "Disk 4 CRIT Rate or CRIT DMG / Disk 5 PEN Ratio or Ether DMG or ATK% / Disk 6 ATK%",
+        "subStats": "CRIT Rate, CRIT DMG, ATK%, PEN, Flat ATK"
       }
     }
   ]

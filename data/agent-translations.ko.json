@@ -25,7 +25,8 @@
       "Angels of Delusion": "AOD",
       "Metropolitan Order Division": "도시 관리부",
       "Cunning Hares AKA Gentle House": "교활한 토끼굴",
-      "Roscaelifer External Strategy Department": "로스캘리퍼 외무전략국"
+      "Roscaelifer External Strategy Department": "로스캘리퍼 외무전략국",
+      "Phaethon": "파에톤"
     },
     "banners": {
       "Mellow Waveride": "게으른 파도",
@@ -89,7 +90,8 @@
       "White Water Ballad": "물빛 노랫소리",
       "Shining Aria": "빛의 아리아",
       "Notes From the Chained": "수감자 수기",
-      "Wuthering Salon": "울부짖는 살롱"
+      "Wuthering Salon": "울부짖는 살롱",
+      "The Sky Ablaze": "새벽녘 여행기"
     }
   },
   "agents": {
@@ -743,6 +745,22 @@
         },
         "mainStats": "4번 치확 / 5번 불피증 또는 공퍼 / 6번 충격력",
         "subStats": "치확, 공퍼, 치피"
+      }
+    },
+    "pyrois": {
+      "name": "피로이스",
+      "role": "강공",
+      "element": "에테르",
+      "faction": "파에톤",
+      "reviewStatus": "",
+      "banners": {},
+      "build": {
+        "discs": {
+          "The Sky Ablaze 4-PC": "새벽녘 여행기(4)",
+          "Puffer Electro 2-PC": "복어 일렉트로(2)"
+        },
+        "mainStats": "4번 치확 또는 치피 / 5번 관통률 또는 에피증 또는 공퍼 / 6번 공퍼",
+        "subStats": "치확, 치피, 공퍼, 관통 수치, 깡공"
       }
     }
   }

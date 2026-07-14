@@ -78,6 +78,8 @@ const translations = {
       watch: "Watch",
       emptyState: "No agents match the current filter.",
       noLimitedBanner: "No limited banner",
+      freeStoryReward: "Free Version {version} story reward",
+      permanentStoryUnlock: "Permanent story unlock",
       reviewNeeded: "Review needed",
     },
     timeline: {
@@ -190,6 +192,8 @@ const translations = {
       watch: "주시",
       emptyState: "현재 필터와 일치하는 에이전트가 없습니다.",
       noLimitedBanner: "한정 배너 없음",
+      freeStoryReward: "버전 {version} 스토리 무료 배포",
+      permanentStoryUnlock: "상시 스토리 획득",
       reviewNeeded: "검토 필요",
     },
     timeline: {
@@ -496,6 +500,7 @@ function renderAgents() {
     .map((agent) => {
       const localized = localizeAgent(agent);
       const isSaved = saved.has(agent.id);
+      const hasLimitedBanner = agent.banners?.length > 0;
 
       return `
         <article class="agent-card">
@@ -519,12 +524,19 @@ function renderAgents() {
               <strong>${escapeHtml(localized.displaySubStats)}</strong>
             </div>
             <div class="tag-row">
-              <span class="tag">${escapeHtml(t("agent.rerunTag", { status: localized.displayStatus }))}</span>
-              <span class="tag">${escapeHtml(t("agent.lastTag", { date: agent.lastBanner }))}</span>
+              ${
+                hasLimitedBanner
+                  ? `<span class="tag">${escapeHtml(t("agent.rerunTag", { status: localized.displayStatus }))}</span>
+                     <span class="tag">${escapeHtml(t("agent.lastTag", { date: agent.lastBanner }))}</span>`
+                  : `<span class="tag">${escapeHtml(t("agent.noLimitedBanner"))}</span>
+                     <span class="tag">${escapeHtml(t("agent.freeStoryReward", { version: agent.acquisition?.version || "" }))}</span>`
+              }
               <span class="tag">${escapeHtml(localized.displayReviewStatus)}</span>
             </div>
             <footer class="agent-footer">
-              <span class="gap-days">${escapeHtml(t("agent.gapDays", { count: agent.gap }))}</span>
+              <span class="gap-days">${escapeHtml(
+                hasLimitedBanner ? t("agent.gapDays", { count: agent.gap }) : t("agent.permanentStoryUnlock"),
+              )}</span>
               <button class="watch-button ${isSaved ? "is-saved" : ""}" type="button" data-watch="${escapeHtml(agent.id)}">
                 ${escapeHtml(isSaved ? t("agent.saved") : t("agent.watch"))}
               </button>
@@ -542,6 +554,7 @@ function renderAgents() {
 
 function renderTimeline() {
   timeline.innerHTML = [...agents]
+    .filter((agent) => agent.banners?.length > 0)
     .sort((a, b) => b.gap - a.gap)
     .map((agent) => {
       const localized = localizeAgent(agent);
