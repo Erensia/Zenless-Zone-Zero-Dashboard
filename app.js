@@ -79,6 +79,8 @@ const translations = {
       emptyState: "No agents match the current filter.",
       noLimitedBanner: "No limited banner",
       freeStoryReward: "Free Version {version} story reward",
+      freeDistribution: "Free distribution (Version {version})",
+      freeDistributionAgent: "Free distribution agent",
       permanentStoryUnlock: "Permanent story unlock",
       reviewNeeded: "Review needed",
     },
@@ -193,6 +195,8 @@ const translations = {
       emptyState: "현재 필터와 일치하는 에이전트가 없습니다.",
       noLimitedBanner: "한정 배너 없음",
       freeStoryReward: "버전 {version} 스토리 무료 배포",
+      freeDistribution: "무료 배포 (버전 {version})",
+      freeDistributionAgent: "무료 배포 캐릭터",
       permanentStoryUnlock: "상시 스토리 획득",
       reviewNeeded: "검토 필요",
     },
@@ -381,6 +385,10 @@ function getRerunStatus(gap) {
   return "Medium";
 }
 
+function isRerunEligible(agent) {
+  return agent.banners?.length > 0 && agent.acquisition?.type !== "free";
+}
+
 function hydrateAgent(agent) {
   const lastBanner = getLastBanner(agent);
   const today = dataMeta.currentDate || new Date().toISOString().slice(0, 10);
@@ -468,7 +476,7 @@ function applyStaticTranslations() {
 function renderSummary() {
   count.textContent = agents.length;
 
-  const sortedByGap = [...agents].sort((a, b) => b.gap - a.gap);
+  const sortedByGap = agents.filter(isRerunEligible).sort((a, b) => b.gap - a.gap);
   const oldest = sortedByGap[0] ? localizeAgent(sortedByGap[0]) : null;
   const reviewOpen = agents.filter((agent) => agent.reviewStatus !== "verified").length;
   const discCounts = new Map();
@@ -501,6 +509,7 @@ function renderAgents() {
       const localized = localizeAgent(agent);
       const isSaved = saved.has(agent.id);
       const hasLimitedBanner = agent.banners?.length > 0;
+      const isFreeDistribution = agent.acquisition?.type === "free";
 
       return `
         <article class="agent-card">
@@ -525,7 +534,11 @@ function renderAgents() {
             </div>
             <div class="tag-row">
               ${
-                hasLimitedBanner
+                isFreeDistribution
+                  ? `<span class="tag">${escapeHtml(
+                      t("agent.freeDistribution", { version: agent.acquisition?.version || "" }),
+                    )}</span>`
+                  : hasLimitedBanner
                   ? `<span class="tag">${escapeHtml(t("agent.rerunTag", { status: localized.displayStatus }))}</span>
                      <span class="tag">${escapeHtml(t("agent.lastTag", { date: agent.lastBanner }))}</span>`
                   : `<span class="tag">${escapeHtml(t("agent.noLimitedBanner"))}</span>
@@ -535,7 +548,11 @@ function renderAgents() {
             </div>
             <footer class="agent-footer">
               <span class="gap-days">${escapeHtml(
-                hasLimitedBanner ? t("agent.gapDays", { count: agent.gap }) : t("agent.permanentStoryUnlock"),
+                isFreeDistribution
+                  ? t("agent.freeDistributionAgent")
+                  : hasLimitedBanner
+                    ? t("agent.gapDays", { count: agent.gap })
+                    : t("agent.permanentStoryUnlock"),
               )}</span>
               <button class="watch-button ${isSaved ? "is-saved" : ""}" type="button" data-watch="${escapeHtml(agent.id)}">
                 ${escapeHtml(isSaved ? t("agent.saved") : t("agent.watch"))}
@@ -554,7 +571,7 @@ function renderAgents() {
 
 function renderTimeline() {
   timeline.innerHTML = [...agents]
-    .filter((agent) => agent.banners?.length > 0)
+    .filter(isRerunEligible)
     .sort((a, b) => b.gap - a.gap)
     .map((agent) => {
       const localized = localizeAgent(agent);

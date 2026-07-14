@@ -210,6 +210,10 @@
       "faction": "Hollow Special Operations Section 6",
       "reviewStatus": "verified",
       "sourceUrl": "https://www.prydwen.gg/zenless/characters/harumasa",
+      "acquisition": {
+        "type": "free",
+        "version": "1.4"
+      },
       "banners": [
         { "name": "Per Aspera", "version": "1.4", "phase": "I", "type": "debut", "startDate": "2024-12-17", "endDate": "2025-01-21" }
       ],
@@ -550,6 +554,10 @@
       "faction": "Krampus Compliance Authority",
       "reviewStatus": "verified",
       "sourceUrl": "https://zenless-zone-zero.fandom.com/wiki/Zhao",
+      "acquisition": {
+        "type": "free",
+        "version": "2.5"
+      },
       "banners": [
         { "name": "Priceless Heart", "version": "2.5", "phase": "I", "type": "debut", "startDate": "2025-12-29", "endDate": "2026-02-05" }
       ],
